@@ -1,0 +1,9438 @@
+canonical_identifier: bkk:krp/KR6s0001/v1
+canonical_location: https://kanripo.org/bkk/KR6s0001/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 經律異相
+  identifiers:
+    alt_id:
+    - T53n2121
+  tags:
+    kr-categories:
+    - KR6s
+    - T53n
+    auth-cat: T53
+    tls-regions: reg025
+    tls-internal: swl
+  source:
+    repository: tls-texts
+    path: data/tls/KR6s0001.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0001_000.yaml, hash: 'sha256:5307df62925bdb0e2061947c711718f86a6784f05459f4a2f66e2d396acce719'}
+  - {seq: 2, filename: KR6s0001_002.yaml, hash: 'sha256:adf2057af0776930c8f98f7fedc1c9d2c8671b56697df72322de0a38c3675ec8'}
+  - {seq: 3, filename: KR6s0001_003.yaml, hash: 'sha256:4650bd15be3f9c4b8deeb884ce0ad947a4e06b5f116fc8d1b9b3eea601fb0455'}
+  - {seq: 5, filename: KR6s0001_005.yaml, hash: 'sha256:a9bdbf520947d0ffa973534dda2d6eaf125c91acd5f9965e03befc1a279c65f2'}
+  - {seq: 6, filename: KR6s0001_006.yaml, hash: 'sha256:2a3b3b89945c36e43073be50666a8e5a74d8bbd0afe8682d3f8bad3d4dbbd190'}
+  - {seq: 7, filename: KR6s0001_007.yaml, hash: 'sha256:d172d9a6705481fb85ac4f4bee4baa4f8d7a657f9e21824536bcc97f46187662'}
+  - {seq: 9, filename: KR6s0001_009.yaml, hash: 'sha256:46ea242f1324ed6c4dfb473aa7f67b9e6bf7a8f2aced0348f557828aaeeaaaf7'}
+  - {seq: 10, filename: KR6s0001_010.yaml, hash: 'sha256:0a7ed6db11d586236fb24a00c5789b2c33d2e8c7886fd15c609204f0cbae879b'}
+  - {seq: 11, filename: KR6s0001_011.yaml, hash: 'sha256:befb2cb155c05c1d4da7060c95ebf50349960f52e59c109dc019d31a35b9b166'}
+  - {seq: 12, filename: KR6s0001_012.yaml, hash: 'sha256:c8658608d41effcdb7bc867a75bb046bd02cf6cc55a38a272f482f73cb4c001e'}
+  - {seq: 14, filename: KR6s0001_014.yaml, hash: 'sha256:b6b505d3a4d83fa4b5d61f45941f9babb8bd9c16f5e2881bdc1214faed8cbd8c'}
+  - {seq: 15, filename: KR6s0001_015.yaml, hash: 'sha256:63882acb6efe5b606f3d85962ab07467398eac0b0ec2a85c5e11bfd1b5efda2a'}
+  - {seq: 16, filename: KR6s0001_016.yaml, hash: 'sha256:91d2d45dc5c6feda4837e9e70ec77e87a57fefbc0ec74d160693ce7c0d283ab6'}
+  - {seq: 17, filename: KR6s0001_017.yaml, hash: 'sha256:b9c2a58ac3da75fe8173c6050cbcefb5e827236f255a9ac8b53771a9f9de2d74'}
+  - {seq: 18, filename: KR6s0001_018.yaml, hash: 'sha256:f34aa054c5588234b0629f21f1a6cadaee38b25cb274e962254f06b36f50127b'}
+  - {seq: 19, filename: KR6s0001_019.yaml, hash: 'sha256:9338455fbb4a9d9c83b821b07f0ed4d9d07064358503c0d61491bc17e17f9325'}
+  - {seq: 20, filename: KR6s0001_020.yaml, hash: 'sha256:bac45eb479006bce780012652400e7c435c15478cb6fb362e9e9a47526fad5a2'}
+  - {seq: 21, filename: KR6s0001_021.yaml, hash: 'sha256:750ab7741a30a369126d67ec0f8a57c97530f188d2efae06bad2e3d8d7c51938'}
+  - {seq: 22, filename: KR6s0001_022.yaml, hash: 'sha256:b5ef96d2e58f16828e9601b77e7b71fcd46ebaa074f8592cdc0a6e9e14406504'}
+  - {seq: 23, filename: KR6s0001_023.yaml, hash: 'sha256:02d96f147515d6081e3d06649c051f83bb3188cfd1ac66f6d8167f0f4d4da449'}
+  - {seq: 25, filename: KR6s0001_025.yaml, hash: 'sha256:c96a257ef7d61a29e6981e726d320baa60f09bb12455ed362b639245878d9e0f'}
+  - {seq: 26, filename: KR6s0001_026.yaml, hash: 'sha256:a3942f37e3899aadc2363b5792c3151ffd54369631f3554e758b0988fd96b8fd'}
+  - {seq: 27, filename: KR6s0001_027.yaml, hash: 'sha256:adead835c4da3d23fb53a9292ac65e442b0a0a89cfd98f138ff40c61156595b7'}
+  - {seq: 28, filename: KR6s0001_028.yaml, hash: 'sha256:87cf0375b5c12915843e3482ea431a14083b5ef7bbf246e941914ea71ff71054'}
+  - {seq: 29, filename: KR6s0001_029.yaml, hash: 'sha256:67add18e280821f2e3ae0e524e7be20508b4959326e52b49424d14e68b14d1f4'}
+  - {seq: 30, filename: KR6s0001_030.yaml, hash: 'sha256:0c4f5ced2942414629a0a79e5b0d127461624b374aba4117c15538edc37cb1fd'}
+  - {seq: 32, filename: KR6s0001_032.yaml, hash: 'sha256:9134e43bf9bc411c67314a0e34cb680e044e4c0a2acb4d67d251573f0d29a4ba'}
+  - {seq: 33, filename: KR6s0001_033.yaml, hash: 'sha256:778699c9c3a16a696269a095dcce0584ca0a5915c0ccc9104cbb339ec101c6d8'}
+  - {seq: 34, filename: KR6s0001_034.yaml, hash: 'sha256:033734cac6f9ab0279fd6030d405b417ab0137ccff2405a668c924daa991a370'}
+  - {seq: 36, filename: KR6s0001_036.yaml, hash: 'sha256:63eae16b009770ec450d1751c14c43c08cce3ecce39e505c3d2c6be30bb2e987'}
+  - {seq: 38, filename: KR6s0001_038.yaml, hash: 'sha256:461e26b663956e3c4aaa6ecfbfe59611c881c8f36305b580c29b5fc2f85dec83'}
+  - {seq: 40, filename: KR6s0001_040.yaml, hash: 'sha256:ce33ce4da7fa79d01941b3473858bd2bbc7d7f9b31c1299e76c8e0dde882ea1d'}
+  - {seq: 41, filename: KR6s0001_041.yaml, hash: 'sha256:9d363ed5a9c012b3158d837e8ad27cd3c744ed8325f6cea47cf92a5f81d9668c'}
+  - {seq: 43, filename: KR6s0001_043.yaml, hash: 'sha256:83ddb06c6a8ae550942da260e1a1c884404ae729068ad5a338c4d27cdcd62641'}
+  - {seq: 44, filename: KR6s0001_044.yaml, hash: 'sha256:9d215953b3d8df2ab695eb71f3566a06610cb4d9a1a05655dc1c603695a6730c'}
+  - {seq: 45, filename: KR6s0001_045.yaml, hash: 'sha256:1d1c915ea359683663cee9aac1149b85531a27f78cd9437cc8f4a02f792e5483'}
+  - {seq: 48, filename: KR6s0001_048.yaml, hash: 'sha256:7cf3cc01b9441d4685377fc1a0a7b4268fa14ada74bac5d41fe6ce0fe2a63ab3'}
+  - {seq: 50, filename: KR6s0001_050.yaml, hash: 'sha256:06975689688e0d7c3e855b20103e3a5c712d5d8805be5e1b22f33bae28bae70c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0001_000.markers.yaml, hash: 'sha256:1109fa508150f115fe41e493e60837ed39c5c9231e55173826f209df4b804859'}
+  - {seq: 2, role: markers, filename: assets/KR6s0001_002.markers.yaml, hash: 'sha256:004b2b6c58ced69d7b0d85d27d77879a5b0e7c68549f55302c386bf32b1e84bb'}
+  - {seq: 3, role: markers, filename: assets/KR6s0001_003.markers.yaml, hash: 'sha256:96cd3b365a839401e520dae76e655927752eb4d14e723e00e7034e4e0729ac3a'}
+  - {seq: 5, role: markers, filename: assets/KR6s0001_005.markers.yaml, hash: 'sha256:d976173e12cb7b629dc15e283f180ef9a330f549fab5cb0157eda857aa0698a5'}
+  - {seq: 6, role: markers, filename: assets/KR6s0001_006.markers.yaml, hash: 'sha256:b9b94195faf7b46c448302ec4d022f259542ce399aafa175e02a5a0e030b2a7b'}
+  - {seq: 7, role: markers, filename: assets/KR6s0001_007.markers.yaml, hash: 'sha256:b513dc8858ac76736637571cb83f8a68ca546ac12ea8c23c55ecb5097cf99f1e'}
+  - {seq: 9, role: markers, filename: assets/KR6s0001_009.markers.yaml, hash: 'sha256:f0c341582594e5cd895cafb8947183de37df00d31fb62fe2af9c955ef477e66c'}
+  - {seq: 10, role: markers, filename: assets/KR6s0001_010.markers.yaml, hash: 'sha256:a344044476101505104b130e59fbbd62481f37f133bbcd6627f778a2d4188532'}
+  - {seq: 11, role: markers, filename: assets/KR6s0001_011.markers.yaml, hash: 'sha256:cee92e8153560aa4f78200e60ca45d9ce47cc20177b83044b8f49a704bfc3409'}
+  - {seq: 12, role: markers, filename: assets/KR6s0001_012.markers.yaml, hash: 'sha256:e18bbafef72e13f91bff6cfd960689d260b776e38a97d9fbf11cdabdd2ca4667'}
+  - {seq: 14, role: markers, filename: assets/KR6s0001_014.markers.yaml, hash: 'sha256:493e369c431ced046ddee35a4c7695e42ef6aad0f1734e17554820097e13edf6'}
+  - {seq: 15, role: markers, filename: assets/KR6s0001_015.markers.yaml, hash: 'sha256:8c5ef53d916c1dcdf5b594a2a06ac8f2d4d6edb6d39f2425044a6601572f7251'}
+  - {seq: 16, role: markers, filename: assets/KR6s0001_016.markers.yaml, hash: 'sha256:7ae299ee8d28809d08e45b48489b376ae20556c8f9889ecba1bba1ca68a4bf70'}
+  - {seq: 17, role: markers, filename: assets/KR6s0001_017.markers.yaml, hash: 'sha256:0e03df36ae5eb2893a2d7d84115d6f2e072296acda39a1f7432c5f2204871410'}
+  - {seq: 18, role: markers, filename: assets/KR6s0001_018.markers.yaml, hash: 'sha256:bcaa7cebe377b7cfc2a101947d793edfb5a7d2b07681257f2a6cca81fd1d80e9'}
+  - {seq: 19, role: markers, filename: assets/KR6s0001_019.markers.yaml, hash: 'sha256:7206128ae528344e26227e824e743e4ec5648f8edd4f88f56bd2daa22659c6cd'}
+  - {seq: 20, role: markers, filename: assets/KR6s0001_020.markers.yaml, hash: 'sha256:1c2f50e02b7c0f01a0708fa1e2ac2140afe2f78aa56adec627efcb59911e01e7'}
+  - {seq: 21, role: markers, filename: assets/KR6s0001_021.markers.yaml, hash: 'sha256:3d6f743456bb5a6fd2296d9ec869867076e3a752270f8a72e07a0d5bbf75b66b'}
+  - {seq: 22, role: markers, filename: assets/KR6s0001_022.markers.yaml, hash: 'sha256:39a43967269ce048ed2f53b0c55d08623b6f834414b8ac0d71a89e3239b113d2'}
+  - {seq: 23, role: markers, filename: assets/KR6s0001_023.markers.yaml, hash: 'sha256:795e7b7202f06497b97568d7ab9d3bbbbf49055afd968c247ceea26e5e0caa01'}
+  - {seq: 25, role: markers, filename: assets/KR6s0001_025.markers.yaml, hash: 'sha256:08e353e71025760801cf29d5ef2bd680762caec80b4be62c6f5ed1f50ca65ba0'}
+  - {seq: 26, role: markers, filename: assets/KR6s0001_026.markers.yaml, hash: 'sha256:8ca8572ed5a143bc9fa8783e22376264207c06dfe199c22012fdcca5f7f335f7'}
+  - {seq: 27, role: markers, filename: assets/KR6s0001_027.markers.yaml, hash: 'sha256:36332ca75fde8d55a19b1b83bac7b2457e8ab32ff267da04a295e25c7874c4ac'}
+  - {seq: 28, role: markers, filename: assets/KR6s0001_028.markers.yaml, hash: 'sha256:91482293254fd51037630bd41ecde6cb48cf2c42a90de953b2ae6a1549beb4e7'}
+  - {seq: 29, role: markers, filename: assets/KR6s0001_029.markers.yaml, hash: 'sha256:500ec8be8631b920cf13fd9a44e88d9a0a6d6a87247ad39713e201598cee2b1d'}
+  - {seq: 30, role: markers, filename: assets/KR6s0001_030.markers.yaml, hash: 'sha256:0e607870509a4d26ec9416307bdd93c61f0031e44f08913c07f40c43be738af0'}
+  - {seq: 32, role: markers, filename: assets/KR6s0001_032.markers.yaml, hash: 'sha256:37bf52074e4389b785330286f85ce909b501ae58a9342517be97a093d7134e11'}
+  - {seq: 33, role: markers, filename: assets/KR6s0001_033.markers.yaml, hash: 'sha256:b523d43d1ad80b8ea06459cb6db19a03d7e6f68acc500612f28ee095c531db76'}
+  - {seq: 34, role: markers, filename: assets/KR6s0001_034.markers.yaml, hash: 'sha256:426d8494d56081ad9c9368883d78d1d285cbdc29a3f1c8e47b65be29046e4ac2'}
+  - {seq: 36, role: markers, filename: assets/KR6s0001_036.markers.yaml, hash: 'sha256:105f081111edfab57786afae3b612d3dc887bc7c87d7cde17bfeb0a135009ba9'}
+  - {seq: 38, role: markers, filename: assets/KR6s0001_038.markers.yaml, hash: 'sha256:1853468a91ca54c24f253956a92105e0e9deb4e134d38686720c9fe9c32b5bd5'}
+  - {seq: 40, role: markers, filename: assets/KR6s0001_040.markers.yaml, hash: 'sha256:a895ecf654a1c53a6a56442071bf43a1595093f073f92958fb047d74004b5ac0'}
+  - {seq: 41, role: markers, filename: assets/KR6s0001_041.markers.yaml, hash: 'sha256:d80fd6c3778018db5dac70a662955df132bbec190519d9b6a0a62ae883b119aa'}
+  - {seq: 43, role: markers, filename: assets/KR6s0001_043.markers.yaml, hash: 'sha256:640f0d546e6a40330f5c0b6a0dc531804096cf3aeff35308396534285196b660'}
+  - {seq: 44, role: markers, filename: assets/KR6s0001_044.markers.yaml, hash: 'sha256:7b65b7019ac703c5e57db1835acefad905e833ef4787ee777b8b9455c2fd302d'}
+  - {seq: 45, role: markers, filename: assets/KR6s0001_045.markers.yaml, hash: 'sha256:a3e02396694c8b13b76acea5cc51468045f96a55f0a932a60b090ead4b451272'}
+  - {seq: 48, role: markers, filename: assets/KR6s0001_048.markers.yaml, hash: 'sha256:03eaf0e30ce7c0d0ca35b0ade1e83f165017ae2340c53f0775bb02e621a71170'}
+  - {seq: 50, role: markers, filename: assets/KR6s0001_050.markers.yaml, hash: 'sha256:4255aff641aed7d7cb637d3af6461df212f7185a7e7d8068528867fcd8553ae3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-2
+    span:
+    - front
+    - 296
+    - 296
+  label: 天地部
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-3
+    span:
+    - front
+    - 296
+    - 296
+  label: 1 天部上(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-4
+    span:
+    - front
+    - 299
+    - 299
+  label: 1 三界諸天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-5
+    span:
+    - front
+    - 305
+    - 305
+  label: 1 欲界六天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-6
+    span:
+    - front
+    - 311
+    - 311
+  label: 1 四天王天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-7
+    span:
+    - front
+    - 943
+    - 943
+  label: 2 忉利天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-8
+    span:
+    - front
+    - 1575
+    - 1575
+  label: 3 炎摩天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-9
+    span:
+    - front
+    - 1742
+    - 1742
+  label: 4 兜率天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-10
+    span:
+    - front
+    - 1956
+    - 1956
+  label: 5 化樂天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-11
+    span:
+    - front
+    - 2085
+    - 2085
+  label: 6 他化自在天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-12
+    span:
+    - front
+    - 2284
+    - 2284
+  label: 7 魔天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-13
+    span:
+    - front
+    - 2538
+    - 2538
+  label: 2 色界二十三天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-14
+    span:
+    - front
+    - 2546
+    - 2546
+  label: 1 梵身天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-15
+    span:
+    - front
+    - 2624
+    - 2624
+  label: 2 梵輔天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-16
+    span:
+    - front
+    - 2666
+    - 2666
+  label: 3 梵眾天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-17
+    span:
+    - front
+    - 2706
+    - 2706
+  label: 4 大梵天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-18
+    span:
+    - front
+    - 2919
+    - 2919
+  label: 5 光天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-19
+    span:
+    - front
+    - 2946
+    - 2946
+  label: 6 少光天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-20
+    span:
+    - front
+    - 2977
+    - 2977
+  label: 7 無量光天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-21
+    span:
+    - front
+    - 3009
+    - 3009
+  label: 8 光音天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-22
+    span:
+    - front
+    - 3132
+    - 3132
+  label: 9 淨天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-23
+    span:
+    - front
+    - 3160
+    - 3160
+  label: 10 少淨天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-24
+    span:
+    - front
+    - 3214
+    - 3214
+  label: 11 無量淨天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-25
+    span:
+    - front
+    - 3247
+    - 3247
+  label: 12 遍淨天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-26
+    span:
+    - front
+    - 3322
+    - 3322
+  label: 13 嚴飾天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-27
+    span:
+    - front
+    - 3353
+    - 3353
+  label: 14 少嚴飾天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-28
+    span:
+    - front
+    - 3376
+    - 3376
+  label: 15 無量嚴飾天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-29
+    span:
+    - front
+    - 3401
+    - 3401
+  label: 16 嚴飾果實天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-30
+    span:
+    - front
+    - 3448
+    - 3448
+  label: 17 無想天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-31
+    span:
+    - front
+    - 3522
+    - 3522
+  label: 18 不煩天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-32
+    span:
+    - front
+    - 3572
+    - 3572
+  label: 19 無熱天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-33
+    span:
+    - front
+    - 3631
+    - 3631
+  label: 20 善見天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-34
+    span:
+    - front
+    - 3695
+    - 3695
+  label: 21 大善見天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-35
+    span:
+    - front
+    - 3764
+    - 3764
+  label: 22 色究竟天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-36
+    span:
+    - front
+    - 3854
+    - 3854
+  label: 23 摩醯首羅天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-37
+    span:
+    - front
+    - 3983
+    - 3983
+  label: 3 無色四天
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-38
+    span:
+    - front
+    - 4231
+    - 4231
+  label: 2 三界成壞
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-39
+    span:
+    - front
+    - 4237
+    - 4237
+  label: 1 三小災
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-40
+    span:
+    - front
+    - 4793
+    - 4793
+  label: 2 三大災
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-41
+    span:
+    - front
+    - 6975
+    - 6975
+  label: 3 劫之修短
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-42
+    span:
+    - front
+    - 7142
+    - 7142
+  label: 4 日
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-43
+    span:
+    - front
+    - 7346
+    - 7346
+  label: 5 月
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-44
+    span:
+    - front
+    - 7628
+    - 7628
+  label: 6 星
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-45
+    span:
+    - front
+    - 7709
+    - 7709
+  label: 7 雷
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-46
+    span:
+    - front
+    - 7757
+    - 7757
+  label: 8 電
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-47
+    span:
+    - front
+    - 7815
+    - 7815
+  label: 9 雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-48
+    span:
+    - front
+    - 7948
+    - 7948
+  label: 10 風
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6s0001_CBETA_000-mulu-49
+    span:
+    - front
+    - 8030
+    - 8030
+  label: 11 雨
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-juan-start
+    span:
+    - body
+    - 0
+    - 3545
+  label: 經律異相卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 天部下(二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 帝釋從野干受戒法
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-3
+    span:
+    - body
+    - 1355
+    - 1355
+  label: 2 帝釋受不報戒修羅攻之繫以五縛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-4
+    span:
+    - body
+    - 1514
+    - 1514
+  label: 3 帝釋應生驢中歸依三寶從胎而殞還依本身
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-5
+    span:
+    - body
+    - 1689
+    - 1689
+  label: 4 悉鞞梨天子先身布施
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-6
+    span:
+    - body
+    - 2059
+    - 2059
+  label: 5 日天王問日月往行
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-7
+    span:
+    - body
+    - 2199
+    - 2199
+  label: 6 忉利天將終七瑞現遇佛得生人中
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-8
+    span:
+    - body
+    - 2737
+    - 2737
+  label: 7 天人手出甘水濟五百賈人
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-9
+    span:
+    - body
+    - 2947
+    - 2947
+  label: 8 三十三天應生猪中轉入人道
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-10
+    span:
+    - body
+    - 3250
+    - 3250
+  label: 9 天女坐花資生之具盡從花出
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-11
+    span:
+    - body
+    - 3373
+    - 3373
+  label: 10 天寶女口密
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0001_CBETA_002-mulu-12
+    span:
+    - body
+    - 3446
+    - 3446
+  label: 11 天女聞鹿牛彈琴下悉謌舞
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-juan-start
+    span:
+    - body
+    - 0
+    - 12726
+  label: 經律異相卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 地部(三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 閻浮提
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-3
+    span:
+    - body
+    - 13
+    - 13
+  label: 1 國封所產
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-4
+    span:
+    - body
+    - 13
+    - 13
+  label: 1 閻浮提內方圓近遠及所出有
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-5
+    span:
+    - body
+    - 1252
+    - 1252
+  label: 2 精舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-6
+    span:
+    - body
+    - 1255
+    - 1255
+  label: 1 迦蘭陀長者施佛精舍事
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-7
+    span:
+    - body
+    - 1465
+    - 1465
+  label: 2 須達多買園以立精舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-8
+    span:
+    - body
+    - 3209
+    - 3209
+  label: 3 山
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-9
+    span:
+    - body
+    - 3211
+    - 3211
+  label: 1 崑崙寶山為五百羅漢所居
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-10
+    span:
+    - body
+    - 3365
+    - 3365
+  label: 2 閻浮提十大山
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-11
+    span:
+    - body
+    - 3441
+    - 3441
+  label: 3 地大動有八種緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-12
+    span:
+    - body
+    - 3655
+    - 3655
+  label: 4 樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-13
+    span:
+    - body
+    - 3657
+    - 3657
+  label: 1 千光明國樹出法音
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-14
+    span:
+    - body
+    - 3713
+    - 3713
+  label: 2 神藥樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-15
+    span:
+    - body
+    - 3823
+    - 3823
+  label: 3 大藥樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-16
+    span:
+    - body
+    - 3945
+    - 3945
+  label: 4 五面益物大樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-17
+    span:
+    - body
+    - 4139
+    - 4139
+  label: 5 大象藏香
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-18
+    span:
+    - body
+    - 4266
+    - 4266
+  label: 6 牛頭栴檀香
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-19
+    span:
+    - body
+    - 4299
+    - 4299
+  label: 7 須彌南樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-20
+    span:
+    - body
+    - 4412
+    - 4412
+  label: 8 毒樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-21
+    span:
+    - body
+    - 4568
+    - 4568
+  label: 5 河海
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-22
+    span:
+    - body
+    - 4571
+    - 4571
+  label: 1 四大河
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-23
+    span:
+    - body
+    - 4720
+    - 4720
+  label: 2 五大河
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-24
+    span:
+    - body
+    - 4786
+    - 4786
+  label: 3 大海有八德
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-25
+    span:
+    - body
+    - 5120
+    - 5120
+  label: 6 寶珠
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-26
+    span:
+    - body
+    - 5123
+    - 5123
+  label: 1 明月摩尼珠
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-27
+    span:
+    - body
+    - 5244
+    - 5244
+  label: 2 生寶珠
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-28
+    span:
+    - body
+    - 5335
+    - 5335
+  label: 3 光明大寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-29
+    span:
+    - body
+    - 5466
+    - 5466
+  label: 7 人飲乳多少及形壽不同
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-30
+    span:
+    - body
+    - 5693
+    - 5693
+  label: 2 欝單曰
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-31
+    span:
+    - body
+    - 6286
+    - 6286
+  label: 佛部
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-32
+    span:
+    - body
+    - 6286
+    - 6286
+  label: 1 應始終佛部(四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-33
+    span:
+    - body
+    - 6286
+    - 6286
+  label: 1 得道師宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-34
+    span:
+    - body
+    - 6596
+    - 6596
+  label: 2 現生王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-35
+    span:
+    - body
+    - 8598
+    - 8598
+  label: 3 現迹成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-36
+    span:
+    - body
+    - 10143
+    - 10143
+  label: 4 阿難問葬法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-37
+    span:
+    - body
+    - 10528
+    - 10528
+  label: 5 現般涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0001_CBETA_003-mulu-38
+    span:
+    - body
+    - 12354
+    - 12354
+  label: 6 摩耶五衰相
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-juan-start
+    span:
+    - body
+    - 0
+    - 6422
+  label: 經律異相卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 應身益物佛部(五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 胸萬字放光發音
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-3
+    span:
+    - body
+    - 178
+    - 178
+  label: 2 三種密
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-4
+    span:
+    - body
+    - 579
+    - 579
+  label: 3 受阿耆請三月食馬麥
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-5
+    span:
+    - body
+    - 1652
+    - 1652
+  label: 4 與五百僧食馬麥緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-6
+    span:
+    - body
+    - 1804
+    - 1804
+  label: 5 現鐵槍報
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-7
+    span:
+    - body
+    - 2012
+    - 2012
+  label: 6 化四梵志掩耳不受但各聞一句得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-8
+    span:
+    - body
+    - 2318
+    - 2318
+  label: 7 化作梵志度多味象王
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-9
+    span:
+    - body
+    - 2707
+    - 2707
+  label: 8 化盧至長者改兵杖為雜花
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-10
+    span:
+    - body
+    - 3125
+    - 3125
+  label: 9 化作沙門度五比丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-11
+    span:
+    - body
+    - 3405
+    - 3405
+  label: 10 現為沙門化慳貪夫婦
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-12
+    span:
+    - body
+    - 3871
+    - 3871
+  label: 11 化屠兒及諸梵志令得道迹
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-13
+    span:
+    - body
+    - 4139
+    - 4139
+  label: 12 化大江邊諸無信人
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-14
+    span:
+    - body
+    - 4416
+    - 4416
+  label: 13 濟五百賊出家得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-15
+    span:
+    - body
+    - 5007
+    - 5007
+  label: 14 吹香山藥入五百盲賊眼中還得清眼
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-16
+    span:
+    - body
+    - 5175
+    - 5175
+  label: 15 化作執著婆羅門子令其父母還得本心
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-17
+    span:
+    - body
+    - 5312
+    - 5312
+  label: 16 化婬女令生厭苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-18
+    span:
+    - body
+    - 6170
+    - 6170
+  label: 17 現五指為五師子
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0001_CBETA_005-mulu-19
+    span:
+    - body
+    - 6290
+    - 6290
+  label: 18 以足指散巨石
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-juan-start
+    span:
+    - body
+    - 0
+    - 10701
+  label: 經律異相卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 現涅槃後事佛部(六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 天人龍分舍利起塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-3
+    span:
+    - body
+    - 954
+    - 954
+  label: 2 阿育王造八萬四千塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-4
+    span:
+    - body
+    - 1350
+    - 1350
+  label: 3 阿難問八萬四千塔因
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-5
+    span:
+    - body
+    - 1555
+    - 1555
+  label: 4 弗沙蜜多羅王壞八萬四千塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-6
+    span:
+    - body
+    - 2033
+    - 2033
+  label: 5 天愛帝須王起塔請舍利及菩提樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-7
+    span:
+    - body
+    - 4499
+    - 4499
+  label: 6 迦羅越比丘共人起塔獨加供養故手雨七寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-8
+    span:
+    - body
+    - 4792
+    - 4792
+  label: 7 須達起髮爪塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-9
+    span:
+    - body
+    - 4856
+    - 4856
+  label: 8 身去影存仙人從化起髮爪塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-10
+    span:
+    - body
+    - 4972
+    - 4972
+  label: 9 天起牙及缺瓫塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-11
+    span:
+    - body
+    - 5015
+    - 5015
+  label: 10 幼童聚沙為塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-12
+    span:
+    - body
+    - 5197
+    - 5197
+  label: 11 獼猴起土石塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-13
+    span:
+    - body
+    - 5435
+    - 5435
+  label: 12 天上四塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-14
+    span:
+    - body
+    - 5514
+    - 5514
+  label: 13 人中四塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-15
+    span:
+    - body
+    - 5589
+    - 5589
+  label: 14 摩訶薩埵餘骨起塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-16
+    span:
+    - body
+    - 5686
+    - 5686
+  label: 15 佛現菩薩時舍利塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-17
+    span:
+    - body
+    - 5816
+    - 5816
+  label: 16 禁寐王為迦葉佛起塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-18
+    span:
+    - body
+    - 5900
+    - 5900
+  label: 17 治迦葉佛故塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-19
+    span:
+    - body
+    - 6084
+    - 6084
+  label: 18 德主王起五百塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-20
+    span:
+    - body
+    - 6127
+    - 6127
+  label: 19 踊出寶塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-21
+    span:
+    - body
+    - 6846
+    - 6846
+  label: 20 諸佛舍利在金剛塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-22
+    span:
+    - body
+    - 7004
+    - 7004
+  label: 21 起塔中悔後生為大魚
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-23
+    span:
+    - body
+    - 7335
+    - 7335
+  label: 22 造佛形像第
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-24
+    span:
+    - body
+    - 7343
+    - 7343
+  label: 1 優填王造牛頭栴檀像
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-25
+    span:
+    - body
+    - 7581
+    - 7581
+  label: 2 優填王造金像
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-26
+    span:
+    - body
+    - 7761
+    - 7761
+  label: 3 波斯匿王造金像
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-27
+    span:
+    - body
+    - 7820
+    - 7820
+  label: 4 波斯匿王造牛頭栴檀像
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-28
+    span:
+    - body
+    - 8012
+    - 8012
+  label: 5 善容王造石像
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-29
+    span:
+    - body
+    - 8517
+    - 8517
+  label: 6 佛影
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0001_CBETA_006-mulu-30
+    span:
+    - body
+    - 8789
+    - 8789
+  label: 23 法滅盡
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-juan-start
+    span:
+    - body
+    - 0
+    - 18899
+  label: 經律異相卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 4 諸釋部(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 釋氏緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-3
+    span:
+    - body
+    - 453
+    - 453
+  label: 2 淨飯王捨壽
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-4
+    span:
+    - body
+    - 1172
+    - 1172
+  label: 3 摩耶生忉利天
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-5
+    span:
+    - body
+    - 1498
+    - 1498
+  label: 4 大愛道出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-6
+    span:
+    - body
+    - 2564
+    - 2564
+  label: 5 羅睺羅處胎六年
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-7
+    span:
+    - body
+    - 3034
+    - 3034
+  label: 6 羅睺出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-8
+    span:
+    - body
+    - 3943
+    - 3943
+  label: 7 羅云受佛戒得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-9
+    span:
+    - body
+    - 4431
+    - 4431
+  label: 8 難陀出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-10
+    span:
+    - body
+    - 4970
+    - 4970
+  label: 9 調達出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-11
+    span:
+    - body
+    - 5216
+    - 5216
+  label: 10 阿那律出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-12
+    span:
+    - body
+    - 5440
+    - 5440
+  label: 11 跋提出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-13
+    span:
+    - body
+    - 5595
+    - 5595
+  label: 12 琉璃王滅釋種
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-14
+    span:
+    - body
+    - 7277
+    - 7277
+  label: 13 五百釋女欲出家投請二師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-15
+    span:
+    - body
+    - 8267
+    - 8267
+  label: 14 佛奴車匿馬揵陟前世緣願
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-16
+    span:
+    - body
+    - 9786
+    - 9786
+  label: 菩薩部
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-17
+    span:
+    - body
+    - 9786
+    - 9786
+  label: 1 自行菩薩部(八)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-18
+    span:
+    - body
+    - 9786
+    - 9786
+  label: 1 薩陀波崙為聞法賣心血髓
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-19
+    span:
+    - body
+    - 10444
+    - 10444
+  label: 2 藥王今身捨臂先世燒形
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-20
+    span:
+    - body
+    - 10950
+    - 10950
+  label: 3 淨藏淨眼化其父母
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-21
+    span:
+    - body
+    - 11507
+    - 11507
+  label: 4 羼提和山居遇於國王之所割截
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-22
+    span:
+    - body
+    - 11998
+    - 11998
+  label: 5 無言受天戒誨依義思惟獲得四禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-23
+    span:
+    - body
+    - 12483
+    - 12483
+  label: 6 常悲東行求法遇佛示道
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-24
+    span:
+    - body
+    - 13001
+    - 13001
+  label: 7 善信東行為求半偈履泥不溺
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-25
+    span:
+    - body
+    - 13372
+    - 13372
+  label: 8 一切世間現為師婦所愛違命致苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-26
+    span:
+    - body
+    - 14018
+    - 14018
+  label: '9'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-27
+    span:
+    - body
+    - 14221
+    - 14221
+  label: 10 題耆羅那賴提者二人共爭令五日闇冥
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-28
+    span:
+    - body
+    - 14700
+    - 14700
+  label: 11 樂法菩薩捨寶飾以易一偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-29
+    span:
+    - body
+    - 15114
+    - 15114
+  label: 12 為聞半偈捨身
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-30
+    span:
+    - body
+    - 16121
+    - 16121
+  label: 13 久修忍辱割截不憂
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-31
+    span:
+    - body
+    - 16460
+    - 16460
+  label: 14 賣身奉佛聽涅槃一偈割肉無痍
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-32
+    span:
+    - body
+    - 16792
+    - 16792
+  label: 15 為聽法華經大地震裂踊現空中
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-33
+    span:
+    - body
+    - 16876
+    - 16876
+  label: 16 為王採花遇佛供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-34
+    span:
+    - body
+    - 17529
+    - 17529
+  label: 17 持戒發願防之
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-35
+    span:
+    - body
+    - 17939
+    - 17939
+  label: 18 初發心便勝二乘
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-36
+    span:
+    - body
+    - 18174
+    - 18174
+  label: 19 三小兒施佛二發小心一發大心
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0001_CBETA_007-mulu-37
+    span:
+    - body
+    - 18479
+    - 18479
+  label: 20 幼年為鬼欲所迷
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-juan-start
+    span:
+    - body
+    - 0
+    - 4967
+  label: 經律異相卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 外化菩薩部(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 文殊變金光首女令成醜壞
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-3
+    span:
+    - body
+    - 538
+    - 538
+  label: 2 文殊現身諸剎取鉢弘教
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-4
+    span:
+    - body
+    - 1308
+    - 1308
+  label: 3 普賢誓護五種法師
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-5
+    span:
+    - body
+    - 1580
+    - 1580
+  label: 4 淨精進化功德財久忍眾苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-6
+    span:
+    - body
+    - 1886
+    - 1886
+  label: 5 樹提摩納手出龍象
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-7
+    span:
+    - body
+    - 2097
+    - 2097
+  label: 6 普施求珠降伏海神以濟窮乏
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-8
+    span:
+    - body
+    - 3032
+    - 3032
+  label: 7 重勝王與女人一處為阿難所譏
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-9
+    span:
+    - body
+    - 3302
+    - 3302
+  label: 8 大薩他婆渡海船壞殺身濟眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-10
+    span:
+    - body
+    - 3382
+    - 3382
+  label: 9 菩薩端坐山中鳥孺頂上子未能飛不捨去
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-11
+    span:
+    - body
+    - 3464
+    - 3464
+  label: 10 入海採珠以濟貧苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-12
+    span:
+    - body
+    - 3841
+    - 3841
+  label: 11 坐海以救估客
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-13
+    span:
+    - body
+    - 4236
+    - 4236
+  label: 12 從地踊出現長舌相
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0001_CBETA_009-mulu-14
+    span:
+    - body
+    - 4402
+    - 4402
+  label: 13 牧牛小兒善說般若義弘廣大乘
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-juan-start
+    span:
+    - body
+    - 0
+    - 8196
+  label: 經律異相卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 隨機現身菩薩部(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 能仁為帝釋身度先友人
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-3
+    span:
+    - body
+    - 518
+    - 518
+  label: 2 能仁為婬女身轉身作國王捨飴鳥獸
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-4
+    span:
+    - body
+    - 1371
+    - 1371
+  label: 3 釋迦為薩婆達王身割肉貿鷹
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-5
+    span:
+    - body
+    - 1812
+    - 1812
+  label: 4 文殊為年少身化上金光首
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-6
+    span:
+    - body
+    - 2249
+    - 2249
+  label: 5 一切妙見為盲父母子遇王獵所射
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-7
+    span:
+    - body
+    - 4148
+    - 4148
+  label: 6 曠野等為殊形化諸異類
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-8
+    span:
+    - body
+    - 4564
+    - 4564
+  label: 7 婆藪為仙人身度六百二十萬估客
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-9
+    span:
+    - body
+    - 5125
+    - 5125
+  label: 8 轉輪王身發願布施
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-10
+    span:
+    - body
+    - 5668
+    - 5668
+  label: 9 為國王身以眼施病人
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-11
+    span:
+    - body
+    - 5824
+    - 5824
+  label: 10 為國王身治梵志罪
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-12
+    span:
+    - body
+    - 6150
+    - 6150
+  label: 11 為國王身捨國城妻子
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-13
+    span:
+    - body
+    - 6737
+    - 6737
+  label: 12 現為國王身化濟危厄
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-14
+    span:
+    - body
+    - 7941
+    - 7941
+  label: 13 為蓮華王太子身以髓施病人
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0001_CBETA_010-mulu-15
+    span:
+    - body
+    - 8065
+    - 8065
+  label: 14 為王太子身出血施病人
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-juan-start
+    span:
+    - body
+    - 0
+    - 7238
+  label: 經律異相卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 4 隨機見身菩薩部(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 先給四仙人後世為國王
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-3
+    span:
+    - body
+    - 1161
+    - 1161
+  label: 2 為伯叔身意不同故行立殊別
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-4
+    span:
+    - body
+    - 1517
+    - 1517
+  label: 3 為肉山以施眾生
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-5
+    span:
+    - body
+    - 2100
+    - 2100
+  label: 4 為大理家身濟鼈及蛇狐
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-6
+    span:
+    - body
+    - 3078
+    - 3078
+  label: 5 為師子身與獼猴為親友
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-7
+    span:
+    - body
+    - 3352
+    - 3352
+  label: 6 為白象身而現益物
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-8
+    span:
+    - body
+    - 3657
+    - 3657
+  label: 7 昔為龍身勸伴行忍
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-9
+    span:
+    - body
+    - 3890
+    - 3890
+  label: 8 為熊身濟迷路人
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-10
+    span:
+    - body
+    - 4205
+    - 4205
+  label: 9 為鹿王身代懷妊者受死
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-11
+    span:
+    - body
+    - 4847
+    - 4847
+  label: 10 為威德鹿王身落羅網為獵師所放
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-12
+    span:
+    - body
+    - 5005
+    - 5005
+  label: 11 為九色鹿身以救溺人
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-13
+    span:
+    - body
+    - 5620
+    - 5620
+  label: 12 為雁王身獵者得之而放求國報恩
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-14
+    span:
+    - body
+    - 6264
+    - 6264
+  label: 13 為鸚鵡現身救山火以申報恩
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-15
+    span:
+    - body
+    - 6391
+    - 6391
+  label: 14 為雀王身拔虎口骨
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-16
+    span:
+    - body
+    - 6509
+    - 6509
+  label: 15 為大魚身以濟飢渴
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6s0001_CBETA_011-mulu-17
+    span:
+    - body
+    - 6899
+    - 6899
+  label: 16 為鼈王身化諸同類活眾賈人
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-juan-start
+    span:
+    - body
+    - 0
+    - 10251
+  label: 經律異相卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 5 出家菩薩部(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 無垢山居女人庇雨其舍眾仙稱穢升空自證
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-3
+    span:
+    - body
+    - 174
+    - 174
+  label: 2 慧王以百味飯化人入道
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-4
+    span:
+    - body
+    - 445
+    - 445
+  label: 3 上首受恒伽貨身施食
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-5
+    span:
+    - body
+    - 738
+    - 738
+  label: 4 須摩提始是八歲女轉身為男出家說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-6
+    span:
+    - body
+    - 1133
+    - 1133
+  label: 5 摩訶盧讀大乘經為聖所導
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-7
+    span:
+    - body
+    - 1275
+    - 1275
+  label: 6 善慧得五種夢請佛解釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-8
+    span:
+    - body
+    - 1457
+    - 1457
+  label: 7 女人高樓見佛化成男子出家利益
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-9
+    span:
+    - body
+    - 1985
+    - 1985
+  label: 8 女人在胎聽法轉身為丈夫出家修道
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-10
+    span:
+    - body
+    - 2892
+    - 2892
+  label: 9 沙門慈狗轉身為人立不退地
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-11
+    span:
+    - body
+    - 3341
+    - 3341
+  label: 聲聞部
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-12
+    span:
+    - body
+    - 3341
+    - 3341
+  label: 1 聲聞無學僧部(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-13
+    span:
+    - body
+    - 3341
+    - 3341
+  label: 1 迦葉身黃金色婦亦同姿出家得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-14
+    span:
+    - body
+    - 4443
+    - 4443
+  label: 2 迦葉從貧母乞食
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-15
+    span:
+    - body
+    - 4740
+    - 4740
+  label: 3 迦葉結集三藏黜斥阿難使盡餘漏
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-16
+    span:
+    - body
+    - 5669
+    - 5669
+  label: 4 迦葉結法藏竟入鷄足山待彌勒佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-17
+    span:
+    - body
+    - 5834
+    - 5834
+  label: 5 大迦葉賓頭盧君屠鉢歎羅云不般涅槃至佛法滅盡
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-18
+    span:
+    - body
+    - 6029
+    - 6029
+  label: 6 賓頭盧以神力取樹提鉢被擯拘耶尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-19
+    span:
+    - body
+    - 6292
+    - 6292
+  label: 7 憍陳拘隣等五人在先得道二緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-20
+    span:
+    - body
+    - 7195
+    - 7195
+  label: 8 欝鞞羅那提伽耶三迦葉受佛化悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-21
+    span:
+    - body
+    - 7794
+    - 7794
+  label: 9 須菩提前身割口施僧得生天上
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-22
+    span:
+    - body
+    - 8071
+    - 8071
+  label: 10 須菩提初生及出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-23
+    span:
+    - body
+    - 8319
+    - 8319
+  label: 11 阿那律端正或謂美女欲意往向自成女人
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-24
+    span:
+    - body
+    - 8491
+    - 8491
+  label: 12 阿那律化一婬女令得正信
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-25
+    span:
+    - body
+    - 8838
+    - 8838
+  label: 13 阿那律先身為劫以箭挑佛燈得報無量
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-26
+    span:
+    - body
+    - 9146
+    - 9146
+  label: 14 阿那律前生貧窮施緣覺食七生得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6s0001_CBETA_012-mulu-27
+    span:
+    - body
+    - 9407
+    - 9407
+  label: 15 阿那律等共化跋提長者及姊
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-juan-start
+    span:
+    - body
+    - 0
+    - 9484
+  label: 經律異相卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 聲聞無學僧部(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 舍利弗退大乘而向小道
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-3
+    span:
+    - body
+    - 127
+    - 127
+  label: 2 舍利弗從生及出家得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-4
+    span:
+    - body
+    - 1013
+    - 1013
+  label: 3 舍利弗請佛制戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-5
+    span:
+    - body
+    - 1248
+    - 1248
+  label: 4 舍利弗受灌園人浴令生天上
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-6
+    span:
+    - body
+    - 1452
+    - 1452
+  label: 5 舍利弗化人蟒令生天上
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-7
+    span:
+    - body
+    - 2086
+    - 2086
+  label: 6 舍利弗入金剛定為鬼所打不能毀傷
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-8
+    span:
+    - body
+    - 2827
+    - 2827
+  label: 7 舍利弗性憋難求
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-9
+    span:
+    - body
+    - 3042
+    - 3042
+  label: 8 舍利弗先佛涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-10
+    span:
+    - body
+    - 5588
+    - 5588
+  label: 9 舍利弗目連角現神力
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-11
+    span:
+    - body
+    - 6041
+    - 6041
+  label: 10 目連使阿耆河水漲化寶橋渡佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-12
+    span:
+    - body
+    - 6319
+    - 6319
+  label: 11 目連為母造盆
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-13
+    span:
+    - body
+    - 6541
+    - 6541
+  label: 12 目連為魔所嬈
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-14
+    span:
+    - body
+    - 6617
+    - 6617
+  label: 13 目連勸弟施并示報處
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-15
+    span:
+    - body
+    - 6986
+    - 6986
+  label: 14 目連伏菩薩慢
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-16
+    span:
+    - body
+    - 7531
+    - 7531
+  label: 15 目連以神力降化梵志
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-17
+    span:
+    - body
+    - 7927
+    - 7927
+  label: 16 目連化諸鬼神神自說先惡
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-18
+    span:
+    - body
+    - 8072
+    - 8072
+  label: 17 目連現二神足力降二龍王
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-19
+    span:
+    - body
+    - 8487
+    - 8487
+  label: 18 目連遷無熱池現金翅鳥
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-20
+    span:
+    - body
+    - 9001
+    - 9001
+  label: 19 目連三觀事不中其心皆實
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6s0001_CBETA_014-mulu-21
+    span:
+    - body
+    - 9187
+    - 9187
+  label: 20 目連心實事虛
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-juan-start
+    span:
+    - body
+    - 0
+    - 8277
+  label: 經律異相卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 聲聞無學僧部(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 優波離為佛剃髮得入
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-3
+    span:
+    - body
+    - 359
+    - 359
+  label: 2 迦旃延教老母賣貧遂得生天
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-4
+    span:
+    - body
+    - 941
+    - 941
+  label: 3 難陀得柰女接足內愧閑居得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-5
+    span:
+    - body
+    - 1299
+    - 1299
+  label: 4 難陀有三十相與佛相似
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-6
+    span:
+    - body
+    - 1440
+    - 1440
+  label: 5 畢陵伽婆蹉以神足化放牧女人
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-7
+    span:
+    - body
+    - 1621
+    - 1621
+  label: 6 跋難陀為二長老分物佛說其本緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-8
+    span:
+    - body
+    - 2337
+    - 2337
+  label: 7 迦留陀夷非時教化致喪其命
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-9
+    span:
+    - body
+    - 3140
+    - 3140
+  label: 8 阿難與佛先世為善友
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-10
+    span:
+    - body
+    - 4494
+    - 4494
+  label: 9 阿難奉佛勅受持經典供給左右
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-11
+    span:
+    - body
+    - 4882
+    - 4882
+  label: 10 阿難七夢佛為解說
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-12
+    span:
+    - body
+    - 5553
+    - 5553
+  label: 11 阿難為旃陀羅母以呪力所攝
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-13
+    span:
+    - body
+    - 6567
+    - 6567
+  label: 12 阿難乞牛乳佛記其方來
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-14
+    span:
+    - body
+    - 6910
+    - 6910
+  label: 13 阿難化波斯匿王施
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6s0001_CBETA_015-mulu-15
+    span:
+    - body
+    - 7141
+    - 7141
+  label: 14 阿難試山向比丘并問阿育王
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-juan-start
+    span:
+    - body
+    - 0
+    - 7134
+  label: 經律異相卷第十六
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 4 聲聞無學僧部(一六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 末田地龍興猛風不動衣角變火山為天花
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-3
+    span:
+    - body
+    - 115
+    - 115
+  label: 2 舍那婆私變雷電器仗為優鉢羅花
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-4
+    span:
+    - body
+    - 501
+    - 501
+  label: 3 優波笈多出家降魔
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-5
+    span:
+    - body
+    - 1846
+    - 1846
+  label: 4 優波笈多不化犯重人令眷屬滅憍慢
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-6
+    span:
+    - body
+    - 2328
+    - 2328
+  label: 5 優波笈多付囑法藏入於涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-7
+    span:
+    - body
+    - 2509
+    - 2509
+  label: 6 優波笈多化諸虎子捨身得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-8
+    span:
+    - body
+    - 2771
+    - 2771
+  label: 7 羅旬踰乞食不得思惟結解食土入泥洹
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-9
+    span:
+    - body
+    - 3470
+    - 3470
+  label: 8 羅旬踰為乞食難得佛為分律以為五部
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-10
+    span:
+    - body
+    - 3764
+    - 3764
+  label: 9 童子迦葉從尼所產八歲成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-11
+    span:
+    - body
+    - 4153
+    - 4153
+  label: 10 末闡提降伏惡龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-12
+    span:
+    - body
+    - 4457
+    - 4457
+  label: 11 摩哂陀化天愛帝須王
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-13
+    span:
+    - body
+    - 4902
+    - 4902
+  label: 12 分那先為下賤善知方宜遇佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-14
+    span:
+    - body
+    - 5555
+    - 5555
+  label: 13 摩訶迦天時熱現涼風細雨
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-15
+    span:
+    - body
+    - 5977
+    - 5977
+  label: 14 願足化一餓鬼說其往昔惡口
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-16
+    span:
+    - body
+    - 6527
+    - 6527
+  label: 15 沙曷降惡龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6s0001_CBETA_016-mulu-17
+    span:
+    - body
+    - 7038
+    - 7038
+  label: 舍那婆私欲降伏二龍王
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-juan-start
+    span:
+    - body
+    - 0
+    - 8652
+  label: 經律異相卷第十七
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 5 聲聞無學僧部(一七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 僧大不納其妻出家山澤賊害得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-3
+    span:
+    - body
+    - 2026
+    - 2026
+  label: 2 金天前生與婦共以水物施僧今身得井出物如意
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-4
+    span:
+    - body
+    - 2615
+    - 2615
+  label: 3 阿娑陀為尼所悟得道度於商主
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-5
+    span:
+    - body
+    - 3353
+    - 3353
+  label: 4 脩羅陀在胎令母性溫和精進得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-6
+    span:
+    - body
+    - 3449
+    - 3449
+  label: 5 差摩因疾說法心得解脫
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-7
+    span:
+    - body
+    - 3598
+    - 3598
+  label: 6 拘提六反退定害身取證
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-8
+    span:
+    - body
+    - 3735
+    - 3735
+  label: 7 摩訶盧惜義招鈍改悔得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-9
+    span:
+    - body
+    - 4172
+    - 4172
+  label: 8 槃特誦掃忘篲誦篲忘掃
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-10
+    span:
+    - body
+    - 4310
+    - 4310
+  label: 9 朱利槃特誦一偈能解其義又以神力授鉢
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-11
+    span:
+    - body
+    - 4974
+    - 4974
+  label: 10 鴦崛鬘暴害人民遇佛出家得羅漢道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-12
+    span:
+    - body
+    - 5682
+    - 5682
+  label: 11 蜜婆和吒等有習氣
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-13
+    span:
+    - body
+    - 5871
+    - 5871
+  label: 12 兄弟爭財請佛解競為說往事便得四果
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-14
+    span:
+    - body
+    - 6510
+    - 6510
+  label: 13 常給事眾僧飲食衣服得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-15
+    span:
+    - body
+    - 6836
+    - 6836
+  label: 14 見羅剎出家得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-16
+    span:
+    - body
+    - 7057
+    - 7057
+  label: 15 有人避災出家見佛成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-17
+    span:
+    - body
+    - 7173
+    - 7173
+  label: 16 羅漢與象先身兄弟行善不同
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-18
+    span:
+    - body
+    - 7453
+    - 7453
+  label: 17 五百盲兒崎嶇見佛眼明悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-19
+    span:
+    - body
+    - 7831
+    - 7831
+  label: 18 旃陀羅兒被佛慈化悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6s0001_CBETA_017-mulu-20
+    span:
+    - body
+    - 8327
+    - 8327
+  label: 19 獵師捨家學道事
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-juan-start
+    span:
+    - body
+    - 0
+    - 8330
+  label: 經律異相卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 6 聲聞無學僧部(一八)
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 重姓魚吞不死出家悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-3
+    span:
+    - body
+    - 682
+    - 682
+  label: 2 二十耳億精進大過
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-4
+    span:
+    - body
+    - 917
+    - 917
+  label: 3 賴吒為父所要
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-5
+    span:
+    - body
+    - 1090
+    - 1090
+  label: 4 金財以兩錢施佛僧今生手把金錢
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-6
+    span:
+    - body
+    - 1347
+    - 1347
+  label: 5 華天先世採花供養今天雨其花
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-7
+    span:
+    - body
+    - 1631
+    - 1631
+  label: 6 寶天前身以一把石擬珠散僧故生時天雨七寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-8
+    span:
+    - body
+    - 1841
+    - 1841
+  label: 7 少欲知足比丘聞法成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-9
+    span:
+    - body
+    - 2046
+    - 2046
+  label: 8 工巧比丘思惟成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-10
+    span:
+    - body
+    - 2361
+    - 2361
+  label: 9 賊作比丘遇佛悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-11
+    span:
+    - body
+    - 2570
+    - 2570
+  label: 10 貪食比丘觀察得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-12
+    span:
+    - body
+    - 2774
+    - 2774
+  label: 11 乞兒比丘現神力入祇陀宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-13
+    span:
+    - body
+    - 2895
+    - 2895
+  label: 12 四比丘說苦遇佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-14
+    span:
+    - body
+    - 3443
+    - 3443
+  label: 13 四比丘說樂佛謂是苦心悟得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-15
+    span:
+    - body
+    - 3732
+    - 3732
+  label: 14 比丘拔母泥犁之苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-16
+    span:
+    - body
+    - 3959
+    - 3959
+  label: 15 比丘從師教得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-17
+    span:
+    - body
+    - 4185
+    - 4185
+  label: 16 比丘白骨觀入道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-18
+    span:
+    - body
+    - 4410
+    - 4410
+  label: 17 比丘自恣受臘得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-19
+    span:
+    - body
+    - 4607
+    - 4607
+  label: 18 比丘憙眠佛樂宿習得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-20
+    span:
+    - body
+    - 4828
+    - 4828
+  label: 19 比丘好眠見應化深坑懼而得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-21
+    span:
+    - body
+    - 5031
+    - 5031
+  label: 20 比丘多食得羅漢道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-22
+    span:
+    - body
+    - 5261
+    - 5261
+  label: 21 比丘久病佛為湔浣聞法捨命得無餘泥洹
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-23
+    span:
+    - body
+    - 5602
+    - 5602
+  label: 22 比丘因怖得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-24
+    span:
+    - body
+    - 5779
+    - 5779
+  label: 23 比丘與女戲有惡聲自殺天神悟之精進得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-25
+    span:
+    - body
+    - 5912
+    - 5912
+  label: 24 比丘在俗害母為溥首菩薩所化出家得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-26
+    span:
+    - body
+    - 6733
+    - 6733
+  label: 25 比丘貧老公垂殞佛說往行許其出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-27
+    span:
+    - body
+    - 7414
+    - 7414
+  label: 26 比丘見一須陀洹先作維那今獲苦報畏故得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-28
+    span:
+    - body
+    - 7698
+    - 7698
+  label: 27 二比丘所行不同得報亦異
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-29
+    span:
+    - body
+    - 7878
+    - 7878
+  label: 28 沙門樹下坐貪想不除佛化身說法得羅漢道
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-30
+    span:
+    - body
+    - 8124
+    - 8124
+  label: 29 沙門飯僧污手拭柱柱為之裂
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-31
+    span:
+    - body
+    - 8166
+    - 8166
+  label: 30 沙門小便不彈指尿漈鬼面
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6s0001_CBETA_018-mulu-32
+    span:
+    - body
+    - 8247
+    - 8247
+  label: 31 沙門開戶五指火出
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-juan-start
+    span:
+    - body
+    - 0
+    - 10067
+  label: 經律異相卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 7 聲聞不測淺深僧部(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 伊利沙四姓慳貪為天帝所化
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-3
+    span:
+    - body
+    - 312
+    - 312
+  label: 2 貧人婦掃佛地得現世報終至得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-4
+    span:
+    - body
+    - 499
+    - 499
+  label: 3 毘羅斯那微善出家生天得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-5
+    span:
+    - body
+    - 1172
+    - 1172
+  label: 4 跋
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-6
+    span:
+    - body
+    - 1901
+    - 1901
+  label: 5 耶舍因年飢犯欲母為通致佛說往行
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-7
+    span:
+    - body
+    - 2855
+    - 2855
+  label: 6 難提比丘為欲所染說其宿行并鹿斑童子
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-8
+    span:
+    - body
+    - 3652
+    - 3652
+  label: 7 闡陀昔經為奴叛遠從學教授五百童子
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-9
+    span:
+    - body
+    - 4635
+    - 4635
+  label: 8 二摩訶羅同住和合婚姻佛說其往行
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-10
+    span:
+    - body
+    - 5076
+    - 5076
+  label: 9 常歡嫉於無勝佛說往緣栴沙生墮阿鼻
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-11
+    span:
+    - body
+    - 5500
+    - 5500
+  label: 10 持戒堅固生天因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-12
+    span:
+    - body
+    - 5787
+    - 5787
+  label: 11 滿願問餓鬼夫入城久近并答江岸七反成敗
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-13
+    span:
+    - body
+    - 5978
+    - 5978
+  label: 12 比丘遇劫被生草縛不敢挽斷
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-14
+    span:
+    - body
+    - 6098
+    - 6098
+  label: 13 比丘夜不相識各言是鬼
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-15
+    span:
+    - body
+    - 6310
+    - 6310
+  label: 14 比丘遇王難為山神所救
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-16
+    span:
+    - body
+    - 6606
+    - 6606
+  label: 15 比丘誦經臨終見佛闍維舌存
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-17
+    span:
+    - body
+    - 6686
+    - 6686
+  label: 16 比丘居深山為鬼所嬈佛禁非人處住
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-18
+    span:
+    - body
+    - 7030
+    - 7030
+  label: 17 比丘失志心生惑亂
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-19
+    span:
+    - body
+    - 7449
+    - 7449
+  label: 18 珍重沙門母為餓鬼以方便救濟
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-20
+    span:
+    - body
+    - 8027
+    - 8027
+  label: 19 沙門入海龍請供養得摩尼珠
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-21
+    span:
+    - body
+    - 8277
+    - 8277
+  label: 20 沙門煮草變成牛骨
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-22
+    span:
+    - body
+    - 8508
+    - 8508
+  label: 21 沙門行乞主人有珠為鸚鵡所吞橫相苦加忍受不言
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-23
+    span:
+    - body
+    - 8759
+    - 8759
+  label: 22 沙門遇鬼變身乍有乍無
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-24
+    span:
+    - body
+    - 8875
+    - 8875
+  label: 23 沙門得鬼抱安心說化鬼辭謝而去
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-25
+    span:
+    - body
+    - 8969
+    - 8969
+  label: 24 道人度獵師
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6s0001_CBETA_019-mulu-26
+    span:
+    - body
+    - 9152
+    - 9152
+  label: 難提犯波羅夷
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-juan-start
+    span:
+    - body
+    - 0
+    - 3616
+  label: 經律異相卷第二十
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 8 聲聞學人僧部(二〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 選擇遇佛善誘捨於愛欲得第三果
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-3
+    span:
+    - body
+    - 982
+    - 982
+  label: 2 須陀洹婦病於從事一悟得
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-4
+    span:
+    - body
+    - 1429
+    - 1429
+  label: 3 比丘自誓入定經時既久出定便死
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-5
+    span:
+    - body
+    - 1653
+    - 1653
+  label: 4 比丘坐禪為毒蛇害生天見佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-6
+    span:
+    - body
+    - 1912
+    - 1912
+  label: 5 比丘遮國王著巾屣禮佛聽法
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-7
+    span:
+    - body
+    - 2207
+    - 2207
+  label: 6 比丘修不淨觀得須陀洹道
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-8
+    span:
+    - body
+    - 2609
+    - 2609
+  label: 7 盲比丘倩人袵聞法得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-9
+    span:
+    - body
+    - 2753
+    - 2753
+  label: 8 三藏比丘著弊服常飢好衣得食
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-10
+    span:
+    - body
+    - 2880
+    - 2880
+  label: 9 族姓子出家佛為欲愛證賢聖明法
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6s0001_CBETA_020-mulu-11
+    span:
+    - body
+    - 3165
+    - 3165
+  label: 10 旃陀羅七子為王逼殺失命
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-juan-start
+    span:
+    - body
+    - 0
+    - 6211
+  label: 經律異相卷第二十一
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 9 聲聞現行惡行僧部(二一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 調達與佛結怨之始
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-3
+    span:
+    - body
+    - 402
+    - 402
+  label: 2 調達欲害佛及佛弟子
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-4
+    span:
+    - body
+    - 929
+    - 929
+  label: 3 調達博學兼修神足止要利養
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-5
+    span:
+    - body
+    - 1956
+    - 1956
+  label: 4 調達拘迦利更相讚歎
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-6
+    span:
+    - body
+    - 2137
+    - 2137
+  label: 5 調達就佛索眾不得翻失眷屬
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-7
+    span:
+    - body
+    - 3077
+    - 3077
+  label: 6 調達先身為野狐
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-8
+    span:
+    - body
+    - 3519
+    - 3519
+  label: 7 調達欲侵陵拘夷身入地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-9
+    span:
+    - body
+    - 3835
+    - 3835
+  label: 8 提婆達多昔為野干破瓶喪命
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-10
+    span:
+    - body
+    - 4044
+    - 4044
+  label: 9 提婆達多昔為獼猴取井中月
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-11
+    span:
+    - body
+    - 4251
+    - 4251
+  label: 10 提婆達多先身殺金色師子
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-12
+    span:
+    - body
+    - 4823
+    - 4823
+  label: 11 提舍等四比丘受罪輕重
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6s0001_CBETA_021-mulu-13
+    span:
+    - body
+    - 5401
+    - 5401
+  label: 12 善星比丘違反如來謗無因果
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-juan-start
+    span:
+    - body
+    - 0
+    - 5372
+  label: 經律異相卷第二十二
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 10 聲聞無學沙彌僧部(二二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 雙德雙福二沙彌遇佛成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-3
+    span:
+    - body
+    - 603
+    - 603
+  label: 2 須陀耶在塚生長遇佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-4
+    span:
+    - body
+    - 1372
+    - 1372
+  label: 3 均提沙彌出家并前身因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-5
+    span:
+    - body
+    - 1886
+    - 1886
+  label: 4 沙彌救蟻延壽精進得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-6
+    span:
+    - body
+    - 2174
+    - 2174
+  label: 5 沙彌推師倒地而亡以無惡心精進得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-7
+    span:
+    - body
+    - 2456
+    - 2456
+  label: 6 沙彌早夭生天失善師友憤念詣佛得分別聖諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-8
+    span:
+    - body
+    - 2785
+    - 2785
+  label: 7 純頭沙彌為鬼所敬用須跋外道自然降伏
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-9
+    span:
+    - body
+    - 3449
+    - 3449
+  label: 8 沙彌隨聖師入山得四通知為五母所痛念
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-10
+    span:
+    - body
+    - 3908
+    - 3908
+  label: 9 沙彌護戒捨所愛身
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-11
+    span:
+    - body
+    - 4801
+    - 4801
+  label: 10 沙彌於龍女生愛遂生龍中
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6s0001_CBETA_022-mulu-12
+    span:
+    - body
+    - 5245
+    - 5245
+  label: 11 沙彌愛酪即受蟲身
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-juan-start
+    span:
+    - body
+    - 0
+    - 20697
+  label: 經律異相卷第二十三
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 11 聲聞無學尼僧部(二三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 跋陀羅自識宿命遇佛成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-3
+    span:
+    - body
+    - 910
+    - 910
+  label: 2 叔離以
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-4
+    span:
+    - body
+    - 1526
+    - 1526
+  label: 3 跋陀迦毘羅為王所逼其心無染
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-5
+    span:
+    - body
+    - 1837
+    - 1837
+  label: 4 華色得道後臥婆羅門竊行不淨
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-6
+    span:
+    - body
+    - 2700
+    - 2700
+  label: 5 蓮華婬女見化人聞說法意解
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-7
+    span:
+    - body
+    - 3036
+    - 3036
+  label: 6 五百婆羅門女聞法開悟
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-8
+    span:
+    - body
+    - 3386
+    - 3386
+  label: 7 婆羅門尼請優陀夷慢不聞法
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-9
+    span:
+    - body
+    - 3937
+    - 3937
+  label: 8 差摩蓮華遇強暴人脫眼獲免
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-10
+    span:
+    - body
+    - 4207
+    - 4207
+  label: 9 毘低羅先慳貪從佛受化悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-11
+    span:
+    - body
+    - 5412
+    - 5412
+  label: 10 婆四吒母喪子發狂聞法得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-12
+    span:
+    - body
+    - 5591
+    - 5591
+  label: 11 孤獨母女為王所納出家悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-13
+    span:
+    - body
+    - 8825
+    - 8825
+  label: 12 尸利摩忘飢贍僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-14
+    span:
+    - body
+    - 9120
+    - 9120
+  label: 13 暴志前生為鼈婦
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-15
+    span:
+    - body
+    - 9450
+    - 9450
+  label: 14 暴志謗佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-16
+    span:
+    - body
+    - 9854
+    - 9854
+  label: 國王部
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-17
+    span:
+    - body
+    - 9854
+    - 9854
+  label: 1 轉輪聖王諸國王部(二四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-18
+    span:
+    - body
+    - 9854
+    - 9854
+  label: 1 劫初人王始原
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-19
+    span:
+    - body
+    - 10130
+    - 10130
+  label: 2 大王致輪之初
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-20
+    span:
+    - body
+    - 10388
+    - 10388
+  label: 3 金輪王王化方法
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-21
+    span:
+    - body
+    - 12169
+    - 12169
+  label: 4 燈光金輪王捨臂
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-22
+    span:
+    - body
+    - 12834
+    - 12834
+  label: 5 蓋事金輪王有大利益
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-23
+    span:
+    - body
+    - 14158
+    - 14158
+  label: 6 轉輪王為半偈剜身然千燈
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-24
+    span:
+    - body
+    - 15197
+    - 15197
+  label: 7 摩調金輪王捨國學道
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-25
+    span:
+    - body
+    - 15712
+    - 15712
+  label: 8 無諍念金輪王請佛僧
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-26
+    span:
+    - body
+    - 16746
+    - 16746
+  label: 9 堅固金輪王失輪出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-27
+    span:
+    - body
+    - 17513
+    - 17513
+  label: 10 文陀竭金輪王遊四天下
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-28
+    span:
+    - body
+    - 18026
+    - 18026
+  label: 11 頂生金輪王愛別離苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6s0001_CBETA_023-mulu-29
+    span:
+    - body
+    - 19013
+    - 19013
+  label: 12 阿育四分王始終造業
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-juan-start
+    span:
+    - body
+    - 0
+    - 5521
+  label: 經律異相卷第二十五
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 行菩薩道諸國王部(二五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 虔闍尼婆梨王為聞一偈剜身以然千燈
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-3
+    span:
+    - body
+    - 370
+    - 370
+  label: 2 毘楞竭梨王為請一偈以釘釘身
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-4
+    span:
+    - body
+    - 540
+    - 540
+  label: 3 大光明王捨頭施婆羅門
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-5
+    span:
+    - body
+    - 1533
+    - 1533
+  label: 4 尸毘王割肉代鴿
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-6
+    span:
+    - body
+    - 2095
+    - 2095
+  label: 5 慧燈王好施捨身血肉
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-7
+    span:
+    - body
+    - 3083
+    - 3083
+  label: 6 大力王好施不悋肌體
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-8
+    span:
+    - body
+    - 3319
+    - 3319
+  label: 7 慈力王刺血施五夜
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-9
+    span:
+    - body
+    - 3604
+    - 3604
+  label: 8 須陀須摩王為鹿足王所負聽還布施事畢獲免
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-10
+    span:
+    - body
+    - 4095
+    - 4095
+  label: 9 薩惒檀王以身施婆羅門作奴
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-11
+    span:
+    - body
+    - 4727
+    - 4727
+  label: 10 衢樓婆王為聞一偈捨所愛妻子
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6s0001_CBETA_025-mulu-12
+    span:
+    - body
+    - 4930
+    - 4930
+  label: 11 善宿王好施令鬼王移信
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-juan-start
+    span:
+    - body
+    - 0
+    - 6661
+  label: 經律異相卷第二十六
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 行菩薩道諸國王部(二六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 惒黑王因母疾悟道大行惠施
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-3
+    span:
+    - body
+    - 645
+    - 645
+  label: 2 二王以袈裟上佛得立不退之地
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-4
+    span:
+    - body
+    - 1282
+    - 1282
+  label: 3 薩和達王布施讓國後還為王
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-5
+    span:
+    - body
+    - 2409
+    - 2409
+  label: 4 日難王棄國學道濟三種命
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-6
+    span:
+    - body
+    - 3344
+    - 3344
+  label: 5 仙豫王護法殺婆羅門
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-7
+    span:
+    - body
+    - 3533
+    - 3533
+  label: 6 普明王誦般若偈得免班足王害
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-8
+    span:
+    - body
+    - 3832
+    - 3832
+  label: 7 阿闍世王從文殊解疑得於信忍
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-9
+    span:
+    - body
+    - 5630
+    - 5630
+  label: 8 大光明王始發道心
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6s0001_CBETA_026-mulu-10
+    span:
+    - body
+    - 6277
+    - 6277
+  label: 9 多福王事梵志增福太子奉佛兩師角術
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-juan-start
+    span:
+    - body
+    - 0
+    - 6313
+  label: 經律異相卷第二十七
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 4 行聲聞道諸國王部(二七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 波羅奈王得辟支佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-3
+    span:
+    - body
+    - 173
+    - 173
+  label: 2 月氏王造三十二塔成羅漢道
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-4
+    span:
+    - body
+    - 295
+    - 295
+  label: 3 摩訶劫賓寧王伐舍衛遇佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-5
+    span:
+    - body
+    - 1142
+    - 1142
+  label: 4 有德王擁護弘法法師失命為佛弟子
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-6
+    span:
+    - body
+    - 1481
+    - 1481
+  label: 5 功德莊嚴王請佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-7
+    span:
+    - body
+    - 2107
+    - 2107
+  label: 6 藍達王因目連悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-8
+    span:
+    - body
+    - 3015
+    - 3015
+  label: 7 普安王化四王聞法得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-9
+    span:
+    - body
+    - 4339
+    - 4339
+  label: 8 婆羅門王捨於國俸布施得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-10
+    span:
+    - body
+    - 4754
+    - 4754
+  label: 9 摩達王從羅漢聞法得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-11
+    span:
+    - body
+    - 5122
+    - 5122
+  label: 10 乾陀王捨外習內得須陀洹道
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6s0001_CBETA_027-mulu-12
+    span:
+    - body
+    - 5471
+    - 5471
+  label: 11 普達王遇佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-juan-start
+    span:
+    - body
+    - 0
+    - 6247
+  label: 經律異相卷第二十八
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 5 行聲聞道諸國王部(二八)
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 橫興費調為姦臣所殺鬼復為王
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-3
+    span:
+    - body
+    - 821
+    - 821
+  label: 2 感佛聞法得須陀洹道
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-4
+    span:
+    - body
+    - 1795
+    - 1795
+  label: 3 波斯匿王後園生自然甘蔗粳米
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-5
+    span:
+    - body
+    - 1939
+    - 1939
+  label: 4 波斯匿王請佛解夢
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-6
+    span:
+    - body
+    - 2616
+    - 2616
+  label: 5 波斯匿王求贖女命
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-7
+    span:
+    - body
+    - 2815
+    - 2815
+  label: 6 波斯匿王遊獵遇得末利夫人
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-8
+    span:
+    - body
+    - 3419
+    - 3419
+  label: 7 好信王發願灌佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-9
+    span:
+    - body
+    - 3649
+    - 3649
+  label: 8 耆域藥王請僧佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-10
+    span:
+    - body
+    - 4035
+    - 4035
+  label: 9 瓶沙王有四種畏
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-11
+    span:
+    - body
+    - 5009
+    - 5009
+  label: 10 瓶沙王樂食而死生四天王天
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-12
+    span:
+    - body
+    - 5168
+    - 5168
+  label: 11 瓶沙王與弗迦沙王親厚更獻珍異
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-13
+    span:
+    - body
+    - 5809
+    - 5809
+  label: 12 赤馬天子問佛無生死處
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6s0001_CBETA_028-mulu-14
+    span:
+    - body
+    - 6007
+    - 6007
+  label: 13 多智王佯狂免禍
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-juan-start
+    span:
+    - body
+    - 0
+    - 6128
+  label: 經律異相卷第二十九
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 6 行聲聞道諸國王部(二九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 鏡面王欲起新殿
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-3
+    span:
+    - body
+    - 316
+    - 316
+  label: 2 不梨先泥王請佛解夢
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-4
+    span:
+    - body
+    - 1160
+    - 1160
+  label: 3 惡少王遶塔散寇
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-5
+    span:
+    - body
+    - 1317
+    - 1317
+  label: 4 難國王因兒婦得解
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-6
+    span:
+    - body
+    - 2523
+    - 2523
+  label: 5 阿質王從佛生信
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-7
+    span:
+    - body
+    - 3723
+    - 3723
+  label: 6 優填王請求治化方法
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-8
+    span:
+    - body
+    - 4192
+    - 4192
+  label: 7 優填王惑於女人射其正后矢不能傷
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-9
+    span:
+    - body
+    - 4370
+    - 4370
+  label: 8 檀那王國遭暴水蛇遶其城為二比丘所救
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-10
+    span:
+    - body
+    - 4795
+    - 4795
+  label: 9 國王酒獵聞之修福
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-11
+    span:
+    - body
+    - 4960
+    - 4960
+  label: 10 國王臨死藏珠髻中
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-12
+    span:
+    - body
+    - 5083
+    - 5083
+  label: 11 有王遇伐不拒
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-13
+    span:
+    - body
+    - 5382
+    - 5382
+  label: 12 國王試一智臣
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-14
+    span:
+    - body
+    - 5701
+    - 5701
+  label: 13 驢首王食雪山藥草得作人頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6s0001_CBETA_029-mulu-15
+    span:
+    - body
+    - 5804
+    - 5804
+  label: 14 不眠王殺睡左右
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-juan-start
+    span:
+    - body
+    - 0
+    - 15044
+  label: 經律異相卷第三十
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 7 諸國王夫人部(三〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 阿育王夫人受八歲沙彌化
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-3
+    span:
+    - body
+    - 606
+    - 606
+  label: 2 王后生肉棄水遂生二兒為毘舍離人種
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-4
+    span:
+    - body
+    - 1205
+    - 1205
+  label: 3 拘藍尼國王后悟法
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-5
+    span:
+    - body
+    - 1766
+    - 1766
+  label: 4 末利夫人持齋
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-6
+    span:
+    - body
+    - 2215
+    - 2215
+  label: 5 優達那王妻學道生天
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-7
+    span:
+    - body
+    - 3148
+    - 3148
+  label: 6 國王大夫人與一賢者共王造寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-8
+    span:
+    - body
+    - 3609
+    - 3609
+  label: 太子部
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-9
+    span:
+    - body
+    - 3609
+    - 3609
+  label: 1 行菩薩道諸國太子部(三一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-10
+    span:
+    - body
+    - 3609
+    - 3609
+  label: 1 乾陀尸利國王太子投身餓虎遺骨起塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-11
+    span:
+    - body
+    - 4628
+    - 4628
+  label: 2 曇摩紺為法燒身火坑變為花池
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-12
+    span:
+    - body
+    - 5079
+    - 5079
+  label: 3 忍辱為父殺身
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-13
+    span:
+    - body
+    - 5440
+    - 5440
+  label: 4 智止以血肉施病比丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-14
+    span:
+    - body
+    - 5698
+    - 5698
+  label: 5 月光破身出血髓救病人
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-15
+    span:
+    - body
+    - 5890
+    - 5890
+  label: 6 須闡提太子割肉供父母命
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-16
+    span:
+    - body
+    - 7242
+    - 7242
+  label: 7 須大挐好施為與人白象詰擯山中
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6s0001_CBETA_030-mulu-17
+    span:
+    - body
+    - 10261
+    - 10261
+  label: 8 祇域為
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-juan-start
+    span:
+    - body
+    - 0
+    - 11163
+  label: 經律異相卷第三十二
+  type: juan
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 行菩薩道諸國太子部(三二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 能施王子入海採寶緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-3
+    span:
+    - body
+    - 1518
+    - 1518
+  label: 2 善友好施求珠喪眼還明
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-4
+    span:
+    - body
+    - 5937
+    - 5937
+  label: 3 長生欲報父怨後還得國
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-5
+    span:
+    - body
+    - 6809
+    - 6809
+  label: 4 遮羅國儲形醜失妃運智還得
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-6
+    span:
+    - body
+    - 8022
+    - 8022
+  label: 5 慕魄不言被埋後言得修道
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-7
+    span:
+    - body
+    - 9592
+    - 9592
+  label: 6 薩埵王子捨身
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-8
+    span:
+    - body
+    - 10064
+    - 10064
+  label: 7 人藥王子救疾
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-9
+    span:
+    - body
+    - 10297
+    - 10297
+  label: 8 有一王子聞宿命事怖求以還佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6s0001_CBETA_032-mulu-10
+    span:
+    - body
+    - 10578
+    - 10578
+  label: 9 無畏王子耆婆學術
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6s0001_CBETA_033-juan-start
+    span:
+    - body
+    - 0
+    - 6206
+  label: 經律異相卷第三十三
+  type: juan
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6s0001_CBETA_033-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 學聲聞道諸國太子部(三三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6s0001_CBETA_033-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 均隣儒悟世無常得羅漢道
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6s0001_CBETA_033-mulu-3
+    span:
+    - body
+    - 275
+    - 275
+  label: 2 帝須出家得羅漢道
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6s0001_CBETA_033-mulu-4
+    span:
+    - body
+    - 2560
+    - 2560
+  label: 3 祇陀太子捨五戒行十善請佛聞法得初道果
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6s0001_CBETA_033-mulu-5
+    span:
+    - body
+    - 3106
+    - 3106
+  label: 4 鳩那羅失肉眼得慧眼
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6s0001_CBETA_033-mulu-6
+    span:
+    - body
+    - 5372
+    - 5372
+  label: 5 諸太子問佛已等有出家者佛出所更皆悉悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6s0001_CBETA_033-mulu-7
+    span:
+    - body
+    - 5958
+    - 5958
+  label: 6 最勝王子植德堅固終不可移
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-juan-start
+    span:
+    - body
+    - 0
+    - 10955
+  label: 經律異相卷第三十四
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 4 諸國王女部(三四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 波羅奈王女金色女求佛為夫
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-3
+    span:
+    - body
+    - 631
+    - 631
+  label: 2 波斯匿王女金剛形醜以念佛力立改姝顏
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-4
+    span:
+    - body
+    - 1366
+    - 1366
+  label: 3 波斯匿王女喪婿更於樹下復得後夫
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-5
+    span:
+    - body
+    - 1548
+    - 1548
+  label: 4 安息國王女先從狗來
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-6
+    span:
+    - body
+    - 2111
+    - 2111
+  label: 5 波羅奈國王七女與帝釋共語
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-7
+    span:
+    - body
+    - 2830
+    - 2830
+  label: 6 波斯匿王女金剛為火所焚
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-8
+    span:
+    - body
+    - 3441
+    - 3441
+  label: 7 國王女見水上泡起無常想
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-9
+    span:
+    - body
+    - 3757
+    - 3757
+  label: 8 摩闍尼為婆羅門所嫉
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-10
+    span:
+    - body
+    - 4438
+    - 4438
+  label: 9 國王女狗頭感捕魚師述婆伽
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-11
+    span:
+    - body
+    - 4841
+    - 4841
+  label: 長者部
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-12
+    span:
+    - body
+    - 4841
+    - 4841
+  label: 1 得道長者部(三五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-13
+    span:
+    - body
+    - 4841
+    - 4841
+  label: 1 寶稱長者出家見佛悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-14
+    span:
+    - body
+    - 5320
+    - 5320
+  label: 2 守籠那足下生毛苦行得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-15
+    span:
+    - body
+    - 5811
+    - 5811
+  label: 3 最勝難降染化成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-16
+    span:
+    - body
+    - 6142
+    - 6142
+  label: 4 福增百歲出家見其本骸心曉見道
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-17
+    span:
+    - body
+    - 7368
+    - 7368
+  label: 5 須達多崎嶇見佛時獲悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-18
+    span:
+    - body
+    - 7794
+    - 7794
+  label: 6 須達七貧後得食併奉佛僧倉庫自滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-19
+    span:
+    - body
+    - 8093
+    - 8093
+  label: 7 最勝魔嬈不移
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-20
+    span:
+    - body
+    - 8286
+    - 8286
+  label: 8 申日為佛作毒飯火坑自皆變滅
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-21
+    span:
+    - body
+    - 8790
+    - 8790
+  label: 9 辯意請佛僧有二乞兒一死一為王
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-22
+    span:
+    - body
+    - 9119
+    - 9119
+  label: 10 曇摩留支先身為大魚
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-23
+    span:
+    - body
+    - 9483
+    - 9483
+  label: 11 慳長者入海婦施佛絹眾商皆死唯己獨存
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-24
+    span:
+    - body
+    - 9626
+    - 9626
+  label: 12 毘羅陀請佛僧食而庫藏自滿
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-25
+    span:
+    - body
+    - 9834
+    - 9834
+  label: 13 婆世躓染欲危身為目連所救
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-26
+    span:
+    - body
+    - 10372
+    - 10372
+  label: 14 長者新生一子即識本緣求母請佛甘味自下
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6s0001_CBETA_034-mulu-27
+    span:
+    - body
+    - 10579
+    - 10579
+  label: 15 阿那邠邸七子為財受戒聞法離垢
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-juan-start
+    span:
+    - body
+    - 0
+    - 14140
+  label: 經律異相卷第三十六
+  type: juan
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 雜行長者部(三六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 流水救十千魚
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-3
+    span:
+    - body
+    - 1360
+    - 1360
+  label: 2 樹提伽身生人中受天果報
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-4
+    span:
+    - body
+    - 2165
+    - 2165
+  label: 3 迦羅越手能雨寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-5
+    span:
+    - body
+    - 2442
+    - 2442
+  label: 4 迦羅越以飽食施鳥令出腹中珠
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-6
+    span:
+    - body
+    - 2563
+    - 2563
+  label: 5 忽起經暫貧客作設會即獲華報
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-7
+    span:
+    - body
+    - 3382
+    - 3382
+  label: 6 無耳目舌先世因緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-8
+    span:
+    - body
+    - 4386
+    - 4386
+  label: 7 音悅今身受先世四種報
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-9
+    span:
+    - body
+    - 5582
+    - 5582
+  label: 8 鳩留飢遇樹神因得信解
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-10
+    span:
+    - body
+    - 5808
+    - 5808
+  label: 9 日難財富巨億慳惜不施後生貧盲
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-11
+    span:
+    - body
+    - 6124
+    - 6124
+  label: 10 長者發菩薩心將諸貧人取得珍寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-12
+    span:
+    - body
+    - 6348
+    - 6348
+  label: 11 長者後貧舉金供施耕遇千鼎用之不盡
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-13
+    span:
+    - body
+    - 6536
+    - 6536
+  label: 12 香身長者婦為國王所奪
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-14
+    span:
+    - body
+    - 6848
+    - 6848
+  label: 13 長者婦懷妊口氣香
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-15
+    span:
+    - body
+    - 7035
+    - 7035
+  label: 14 慳財生號哭地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-16
+    span:
+    - body
+    - 7201
+    - 7201
+  label: 15 以擣衣石施人起塔生天
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-17
+    span:
+    - body
+    - 7574
+    - 7574
+  label: 16 須達三子事窮方信
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-18
+    span:
+    - body
+    - 7788
+    - 7788
+  label: 17 須檀子貪財殺弟
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-19
+    span:
+    - body
+    - 7911
+    - 7911
+  label: 18 梨耆彌
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-20
+    span:
+    - body
+    - 8011
+    - 8011
+  label: 19 癡子賣香遲燒之為炭以求速售
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-21
+    span:
+    - body
+    - 8120
+    - 8120
+  label: 優婆塞優婆夷部
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-22
+    span:
+    - body
+    - 8120
+    - 8120
+  label: 1 優婆塞部(三七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-23
+    span:
+    - body
+    - 8120
+    - 8120
+  label: 1 沙門億耳入海見地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-24
+    span:
+    - body
+    - 10274
+    - 10274
+  label: 2 優婆塞持戒鬼代取花
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-25
+    span:
+    - body
+    - 10821
+    - 10821
+  label: 3 優婆塞為王厨吏被逼殺害而指現師子
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-26
+    span:
+    - body
+    - 11087
+    - 11087
+  label: 4 優婆塞被魔試
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-27
+    span:
+    - body
+    - 11219
+    - 11219
+  label: 5 清信士嫁女與事鬼家
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-28
+    span:
+    - body
+    - 11386
+    - 11386
+  label: 6 清信士始精進未懈後生慚愧鬼不能害
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-29
+    span:
+    - body
+    - 11681
+    - 11681
+  label: 7 清信士臨亡夫妻相愛生為婦鼻中虫
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-30
+    span:
+    - body
+    - 11975
+    - 11975
+  label: 8 薄拘羅持一戒得五不死報
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-31
+    span:
+    - body
+    - 12121
+    - 12121
+  label: 9 持戒誦經續明供養鬼不能害
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-32
+    span:
+    - body
+    - 12395
+    - 12395
+  label: 10 執持求還佛戒口中諸鬼出打其身
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-33
+    span:
+    - body
+    - 12751
+    - 12751
+  label: 11 不信罪福夢鬼取之令其受戒後壽百年
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-34
+    span:
+    - body
+    - 12884
+    - 12884
+  label: 12 家有六人割口施僧同受富樂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-35
+    span:
+    - body
+    - 13105
+    - 13105
+  label: 13 有人路行遇見三變身行精進
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6s0001_CBETA_036-mulu-36
+    span:
+    - body
+    - 13407
+    - 13407
+  label: 14 有人命終十日還生述所經見
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-juan-start
+    span:
+    - body
+    - 0
+    - 10185
+  label: 經律異相卷第三十八
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 優婆夷部(三八)
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 優波斯那割肉救病比丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-3
+    span:
+    - body
+    - 880
+    - 880
+  label: 2 阿凡和利至心請佛庫中自然備
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-4
+    span:
+    - body
+    - 1199
+    - 1199
+  label: 3 蘇曼女產十卵卵成十男并其往緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-5
+    span:
+    - body
+    - 1659
+    - 1659
+  label: 4 孤母喪子遇佛慈誘厭愛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-6
+    span:
+    - body
+    - 2000
+    - 2000
+  label: 5 婦人喪失眷屬心發狂癡
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-7
+    span:
+    - body
+    - 2344
+    - 2344
+  label: 6 提韋婆羅門女無子自焚遇辯才沙門聞法悟解
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-8
+    span:
+    - body
+    - 2946
+    - 2946
+  label: 7 女人懷妊願得出家母子為道皆得成立
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-9
+    span:
+    - body
+    - 3206
+    - 3206
+  label: 8 難陀燃燈聲聞神力共不能滅
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-10
+    span:
+    - body
+    - 3800
+    - 3800
+  label: 9 善信女少悟無常秉志清白為天帝所試
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-11
+    span:
+    - body
+    - 4466
+    - 4466
+  label: 外道仙人部
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-12
+    span:
+    - body
+    - 4466
+    - 4466
+  label: 1 外道仙人部(三九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-13
+    span:
+    - body
+    - 4466
+    - 4466
+  label: 1 外道立異見原由
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-14
+    span:
+    - body
+    - 5025
+    - 5025
+  label: 2 六師共誓伺欲降佛累遣覘觀皆從佛化
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-15
+    span:
+    - body
+    - 5457
+    - 5457
+  label: 3 六師與佛弟子捔道力
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-16
+    span:
+    - body
+    - 5841
+    - 5841
+  label: 4 以鐷鐷腹頭上戴火自顯雄異
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-17
+    span:
+    - body
+    - 6145
+    - 6145
+  label: 5 智幻國人事烏與孔雀
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-18
+    span:
+    - body
+    - 6339
+    - 6339
+  label: 6 富蘭迦葉與佛捔道不如自盡
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-19
+    span:
+    - body
+    - 7160
+    - 7160
+  label: 7 羼提仙人修忍行慈為迦利王所割截
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-20
+    span:
+    - body
+    - 7438
+    - 7438
+  label: 8 螺文仙人造書風雨不能飄侵
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-21
+    span:
+    - body
+    - 7539
+    - 7539
+  label: 9 四仙人得道緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-22
+    span:
+    - body
+    - 7805
+    - 7805
+  label: 10 仙人失通生惡道
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-23
+    span:
+    - body
+    - 7963
+    - 7963
+  label: 11 諸仙人見聞女人色聲皆失神通
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-24
+    span:
+    - body
+    - 8145
+    - 8145
+  label: 12 化足手著王女生愛後興惡念墮墜阿鼻
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-25
+    span:
+    - body
+    - 8711
+    - 8711
+  label: 13 提波延那聞舍芝聲起愛
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-26
+    span:
+    - body
+    - 8864
+    - 8864
+  label: 14 雪山仙人與虎行欲生十二子
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-27
+    span:
+    - body
+    - 9172
+    - 9172
+  label: 15 撥劫仙人見王女發欲失通
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6s0001_CBETA_038-mulu-28
+    span:
+    - body
+    - 9444
+    - 9444
+  label: 16 獨角仙人情染世欲為婬女所騎
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-juan-start
+    span:
+    - body
+    - 0
+    - 5646
+  label: 經律異相卷第四十
+  type: juan
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 梵志部(四〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 超術師又從定光佛請記
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-3
+    span:
+    - body
+    - 994
+    - 994
+  label: 2 寶海梵志述其所夢
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-4
+    span:
+    - body
+    - 1545
+    - 1545
+  label: 3 須項梵志聞法憂解
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-5
+    span:
+    - body
+    - 2127
+    - 2127
+  label: 4 摩因提梵志將女妻佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-6
+    span:
+    - body
+    - 2279
+    - 2279
+  label: 5 梵志喪兒從閻羅乞活詣佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-7
+    span:
+    - body
+    - 2859
+    - 2859
+  label: 6 梵志諂施比丘說一偈能消
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-8
+    span:
+    - body
+    - 3085
+    - 3085
+  label: 7 梵志奉佛鉢蜜眾食不減施水中眾生
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-9
+    span:
+    - body
+    - 3569
+    - 3569
+  label: 8 梵志遠學值五無反復
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-10
+    span:
+    - body
+    - 4142
+    - 4142
+  label: 9 梵志兄弟四人同日命終
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-11
+    span:
+    - body
+    - 4472
+    - 4472
+  label: 10 梵志棄端正婦於樹上愛著鄙婢後悔無益
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-12
+    span:
+    - body
+    - 4884
+    - 4884
+  label: 11 梵志夫婦採花失命佛為說其往事
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6s0001_CBETA_040-mulu-13
+    span:
+    - body
+    - 5336
+    - 5336
+  label: 12 梵志失利養殺女人謗佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-juan-start
+    span:
+    - body
+    - 0
+    - 9038
+  label: 經律異相卷第四十一
+  type: juan
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 婆羅門部(四一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 檀膩
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-3
+    span:
+    - body
+    - 1210
+    - 1210
+  label: 2 阿耆尼達多在胎令母能論議
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-4
+    span:
+    - body
+    - 1304
+    - 1304
+  label: 3 鷄頭以身質錢欲飯佛僧帝釋所助乃及於王
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-5
+    span:
+    - body
+    - 2118
+    - 2118
+  label: 4 老乞婆羅門誦佛一偈兒子還相供養
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-6
+    span:
+    - body
+    - 2348
+    - 2348
+  label: 5 散若學射得妻
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-7
+    span:
+    - body
+    - 2615
+    - 2615
+  label: 6 婆羅門以納施佛得聞記
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-8
+    span:
+    - body
+    - 2894
+    - 2894
+  label: 7 婆羅門以餅奉佛聞法得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-9
+    span:
+    - body
+    - 3042
+    - 3042
+  label: 8 拔抵婆羅門瞋失弟子生惡龍中為佛所降
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-10
+    span:
+    - body
+    - 3491
+    - 3491
+  label: 9 婆羅門入定三百餘年
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-11
+    span:
+    - body
+    - 3645
+    - 3645
+  label: 10 婆羅門兒婦信向見其後報
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-12
+    span:
+    - body
+    - 4023
+    - 4023
+  label: 11 婆羅門從佛意解
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-13
+    span:
+    - body
+    - 4399
+    - 4399
+  label: 12 婆羅門持一齋不全生為樹神能出飲食施諸餓者
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-14
+    span:
+    - body
+    - 4688
+    - 4688
+  label: 13 婆羅門夫婦吞金錢為糧身壞人取為福即得道迹
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-15
+    span:
+    - body
+    - 4886
+    - 4886
+  label: 14 婆羅門生美女佛言不好
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-16
+    span:
+    - body
+    - 5042
+    - 5042
+  label: 15 火鬘與瓦師子為善知識共相勸信
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-17
+    span:
+    - body
+    - 5975
+    - 5975
+  label: 16 婆羅門婦事佛為婿所患投河水竭婿方醒悟
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-18
+    span:
+    - body
+    - 6118
+    - 6118
+  label: 居士庶人等部
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-19
+    span:
+    - body
+    - 6118
+    - 6118
+  label: 1 居士部(四二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-20
+    span:
+    - body
+    - 6118
+    - 6118
+  label: 1 琝茶財食自長聞法悟解
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-21
+    span:
+    - body
+    - 6501
+    - 6501
+  label: 2 郁伽見佛其醉自醒受戒以妻施人
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-22
+    span:
+    - body
+    - 6732
+    - 6732
+  label: 3 魚身得富緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-23
+    span:
+    - body
+    - 6938
+    - 6938
+  label: 4 闍利兄弟以法獲財終不散失
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6s0001_CBETA_041-mulu-24
+    span:
+    - body
+    - 7286
+    - 7286
+  label: 5 居士子大意求明月珠
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-juan-start
+    span:
+    - body
+    - 0
+    - 7793
+  label: 經律異相卷第四十三
+  type: juan
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 賈客部(四三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 波利得海神瓔珞上王王及夫人共以獻佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-3
+    span:
+    - body
+    - 516
+    - 516
+  label: 2 善求惡求採寶經飢樹出所須
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-4
+    span:
+    - body
+    - 1022
+    - 1022
+  label: 3 師子有智免羅剎
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-5
+    span:
+    - body
+    - 2302
+    - 2302
+  label: 4 彌蓮持齋得樂蹋母燒頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-6
+    span:
+    - body
+    - 2941
+    - 2941
+  label: 5 優波斯納兄妻後悔為道兄射殺弟矢反自害
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-7
+    span:
+    - body
+    - 3392
+    - 3392
+  label: 6 薩薄然臂濟諸賈客
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-8
+    span:
+    - body
+    - 3559
+    - 3559
+  label: 7 薩薄欲買取五戒羅剎不能得侵
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-9
+    span:
+    - body
+    - 3931
+    - 3931
+  label: 8 商人共鵠生子子皆得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-10
+    span:
+    - body
+    - 4126
+    - 4126
+  label: 9 眾賈飢渴天人指間降八味水
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-11
+    span:
+    - body
+    - 4253
+    - 4253
+  label: 10 商人驅牛以贖龍女得金奉親
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-12
+    span:
+    - body
+    - 4927
+    - 4927
+  label: 11 賈客為羅剎所縛
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-13
+    span:
+    - body
+    - 5078
+    - 5078
+  label: 12 賈客採寶救將死人
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-14
+    span:
+    - body
+    - 5471
+    - 5471
+  label: 13 二賈客採寶貪者沒命廉者安全
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-15
+    span:
+    - body
+    - 5893
+    - 5893
+  label: 14 賈人害侶獨取珍寶大哀殺此凶人
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-16
+    span:
+    - body
+    - 6152
+    - 6152
+  label: 15 五百賈人值摩竭魚稱佛獲免
+  type: mulu
+  level: 1
+- ref:
+    seq: 43
+    marker_id: KR6s0001_CBETA_043-mulu-17
+    span:
+    - body
+    - 6417
+    - 6417
+  label: 16 賈人為友逼飲酒犯戒父母擯出遠國尚為鬼所畏
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-juan-start
+    span:
+    - body
+    - 0
+    - 9452
+  label: 經律異相卷第四十四
+  type: juan
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 3 男庶人部(四四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 颰陀以化城請佛及見佛欲滅化不能
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-3
+    span:
+    - body
+    - 313
+    - 313
+  label: 2 阿難邠坻井出珍寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-4
+    span:
+    - body
+    - 522
+    - 522
+  label: 3 賢直竊珠不欵獲賜
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-5
+    span:
+    - body
+    - 783
+    - 783
+  label: 4 慈羅放鼈後遇大水還濟其命
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-6
+    span:
+    - body
+    - 1191
+    - 1191
+  label: 5 千那傭畫得金設會為婦所訟
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-7
+    span:
+    - body
+    - 1439
+    - 1439
+  label: 6 神識還摩娑故身之骨
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-8
+    span:
+    - body
+    - 1540
+    - 1540
+  label: 7 木巧師與畫師相誑
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-9
+    span:
+    - body
+    - 1849
+    - 1849
+  label: 8 醫治王病差獲王報殊常
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-10
+    span:
+    - body
+    - 2241
+    - 2241
+  label: 9 破齋猶得生天
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-11
+    span:
+    - body
+    - 2370
+    - 2370
+  label: 10 耕夫施僧一訶梨勒果後生為兩國太子
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-12
+    span:
+    - body
+    - 2735
+    - 2735
+  label: 11 供養沙門心有善惡獲報不同
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-13
+    span:
+    - body
+    - 2917
+    - 2917
+  label: 12 舅甥共盜甥黠慧後得王女為妻
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-14
+    span:
+    - body
+    - 3967
+    - 3967
+  label: 13 羅閱國男子與耆闍崛國女人宿世有緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-15
+    span:
+    - body
+    - 4344
+    - 4344
+  label: 14 夫婦約不先語見偷取物夫能不言
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-16
+    span:
+    - body
+    - 4470
+    - 4470
+  label: 15 婦人鼻醜夫割他好者以易之
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-17
+    span:
+    - body
+    - 4559
+    - 4559
+  label: 16 賃人善解鳥語
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-18
+    span:
+    - body
+    - 4693
+    - 4693
+  label: 17 溺人憑鳳獲全附鸕
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-19
+    span:
+    - body
+    - 4770
+    - 4770
+  label: 18 有人買智慧得免大罪
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-20
+    span:
+    - body
+    - 4978
+    - 4978
+  label: 19 有人張鬼免害
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-21
+    span:
+    - body
+    - 5099
+    - 5099
+  label: 20 有人為兩婦所惡以至於死
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-22
+    span:
+    - body
+    - 5269
+    - 5269
+  label: 21 有人遠求仙水主人惡心使登樹得仙
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-23
+    span:
+    - body
+    - 5478
+    - 5478
+  label: 22 有人使鬼得富後害其兒
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-24
+    span:
+    - body
+    - 5677
+    - 5677
+  label: 23 有人富王責條疏已用物王乃覺悟
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-25
+    span:
+    - body
+    - 5801
+    - 5801
+  label: 24 有人為罪王令割肉五斤
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-26
+    span:
+    - body
+    - 5929
+    - 5929
+  label: 25 有二人共誓以胎中兒共為婚姻
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-27
+    span:
+    - body
+    - 6300
+    - 6300
+  label: 26 大姓二兒大子失財被念小子得財獲罪
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-28
+    span:
+    - body
+    - 6587
+    - 6587
+  label: 27 三人共施僧一錢後身獲自然之金
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-29
+    span:
+    - body
+    - 6817
+    - 6817
+  label: 28 貧人供僧報致富
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-30
+    span:
+    - body
+    - 7011
+    - 7011
+  label: 29 貧人得伏藏為王所治
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-31
+    span:
+    - body
+    - 7233
+    - 7233
+  label: 30 貧人買斧不識是寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-32
+    span:
+    - body
+    - 7450
+    - 7450
+  label: 31 貧老夫妻三時懈怠
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-33
+    span:
+    - body
+    - 7683
+    - 7683
+  label: 32 窮人違樹神誓還為樹枝所殺
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-34
+    span:
+    - body
+    - 8257
+    - 8257
+  label: 33 人遇象逐墮深谷際天降甘露遂得昇天
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-35
+    span:
+    - body
+    - 8471
+    - 8471
+  label: 34 五百幼童聚沙興塔命終生天
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-36
+    span:
+    - body
+    - 8684
+    - 8684
+  label: 35 童子施佛豆生天後作轉輪王
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-37
+    span:
+    - body
+    - 8764
+    - 8764
+  label: 36 牧牛小兒取華上佛牛觸而死即生天
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-38
+    span:
+    - body
+    - 8994
+    - 8994
+  label: 37 小兒先身以三錢施今解鳥語遂得為王
+  type: mulu
+  level: 1
+- ref:
+    seq: 44
+    marker_id: KR6s0001_CBETA_044-mulu-39
+    span:
+    - body
+    - 9308
+    - 9308
+  label: 38 諸劫分物不識好者
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-juan-start
+    span:
+    - body
+    - 0
+    - 23077
+  label: 經律異相卷第四十五
+  type: juan
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 4 女庶人部(四五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 長髮女人捨髮供養佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-3
+    span:
+    - body
+    - 251
+    - 251
+  label: 2 獨母見沙門神足願後生百兒
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-4
+    span:
+    - body
+    - 804
+    - 804
+  label: 3 母人懷
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-5
+    span:
+    - body
+    - 1017
+    - 1017
+  label: 4 老母慳病時見地獄婢行善覩有天堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-6
+    span:
+    - body
+    - 1253
+    - 1253
+  label: 5 母人為比丘起屋壽終生天手出眾物
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-7
+    span:
+    - body
+    - 1589
+    - 1589
+  label: 6 母二兒溺死哭知浮者
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-8
+    span:
+    - body
+    - 1665
+    - 1665
+  label: 7 婦人化婿戶上懸鈴使聞聲稱佛後免地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-9
+    span:
+    - body
+    - 1797
+    - 1797
+  label: 8 瞻婆女人身死闍維於火中生子
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-10
+    span:
+    - body
+    - 2474
+    - 2474
+  label: 9 摩那祇女懷杅謗佛地即震裂身陷地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-11
+    span:
+    - body
+    - 2830
+    - 2830
+  label: 10 婬蕩婦人苦一沙門沙門心至火變為水
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-12
+    span:
+    - body
+    - 2996
+    - 2996
+  label: 11 童女火氣入身懷
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-13
+    span:
+    - body
+    - 3197
+    - 3197
+  label: 12 女人懷
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-14
+    span:
+    - body
+    - 3760
+    - 3760
+  label: 13 女人懷
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-15
+    span:
+    - body
+    - 3969
+    - 3969
+  label: 14 女人心緣丈夫誤繫兒入井
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-16
+    span:
+    - body
+    - 4317
+    - 4317
+  label: 15 換貸自取多還少命終為犢
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-17
+    span:
+    - body
+    - 4513
+    - 4513
+  label: 16 青衣割食施辟支佛立改醜顏得為夫人
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-18
+    span:
+    - body
+    - 4658
+    - 4658
+  label: 17 醜婢臨水見他影謂其端正
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-19
+    span:
+    - body
+    - 4859
+    - 4859
+  label: 鬼神部
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-20
+    span:
+    - body
+    - 4859
+    - 4859
+  label: 1 鬼神部(四六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-21
+    span:
+    - body
+    - 4859
+    - 4859
+  label: 1 阿修羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-22
+    span:
+    - body
+    - 4859
+    - 4859
+  label: 1 羅呵王瞋忉利諸天行其頭上興兵大戰
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-23
+    span:
+    - body
+    - 5429
+    - 5429
+  label: 2 毘摩質多有女以妻帝釋為女嫉興兵
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-24
+    span:
+    - body
+    - 5856
+    - 5856
+  label: 3 往昔阿修羅與天戰見帝釋迴車而散
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-25
+    span:
+    - body
+    - 6023
+    - 6023
+  label: 4 羅睺羅有女帝釋強求起兵攻戰
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-26
+    span:
+    - body
+    - 6513
+    - 6513
+  label: 5 阿修羅先身厭為水漂願得長大形
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-27
+    span:
+    - body
+    - 6672
+    - 6672
+  label: 2 乾闥婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-28
+    span:
+    - body
+    - 6872
+    - 6872
+  label: 3 緊那羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-29
+    span:
+    - body
+    - 7125
+    - 7125
+  label: 4 雜鬼神
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-30
+    span:
+    - body
+    - 7129
+    - 7129
+  label: 1 鬼神皆依所止為名
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-31
+    span:
+    - body
+    - 7316
+    - 7316
+  label: 2 餓鬼果報
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-32
+    span:
+    - body
+    - 7668
+    - 7668
+  label: 3 鬼沽酒語主人令湖中取死人金銀
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-33
+    span:
+    - body
+    - 7899
+    - 7899
+  label: 4 金床女裸形著衣火然
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-34
+    span:
+    - body
+    - 8106
+    - 8106
+  label: 5 二鬼負屍拔出手足頭脅從人易之形改心存遇佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-35
+    span:
+    - body
+    - 8380
+    - 8380
+  label: 6 金色神指流為甘露并資生物以給行人
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-36
+    span:
+    - body
+    - 8601
+    - 8601
+  label: 7 毘沙惡鬼食噉人民遇佛悟解
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-37
+    span:
+    - body
+    - 9486
+    - 9486
+  label: 8 鬼子母先食人民佛藏其子然後受化
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-38
+    span:
+    - body
+    - 10330
+    - 10330
+  label: 9 屈摩夜叉請佛設房及燈明
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-39
+    span:
+    - body
+    - 10431
+    - 10431
+  label: 10 魔王嬈目連為說先身為魔事
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-40
+    span:
+    - body
+    - 10682
+    - 10682
+  label: 11 鬼得他心害怨女人
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-41
+    span:
+    - body
+    - 10797
+    - 10797
+  label: 12 波旬嬈固文殊
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-42
+    span:
+    - body
+    - 10937
+    - 10937
+  label: 13 餓鬼請問目連所因得苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-43
+    span:
+    - body
+    - 12122
+    - 12122
+  label: 14 惡鬼見帝釋形稍醜滅
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-44
+    span:
+    - body
+    - 12245
+    - 12245
+  label: 15 鬼還鞭其故屍
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-45
+    span:
+    - body
+    - 12339
+    - 12339
+  label: 畜生部
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-46
+    span:
+    - body
+    - 12339
+    - 12339
+  label: 1 雜獸畜生部(四七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-47
+    span:
+    - body
+    - 12339
+    - 12339
+  label: 1 師子
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-48
+    span:
+    - body
+    - 12343
+    - 12343
+  label: 1 師子王為獼猴欲捨命
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-49
+    span:
+    - body
+    - 12507
+    - 12507
+  label: 2 師子王有十一勝事
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-50
+    span:
+    - body
+    - 12789
+    - 12789
+  label: 3 師子食象哽死木雀為拔得蘇後忘恩
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-51
+    span:
+    - body
+    - 13131
+    - 13131
+  label: 4 師子有二子為獵者所殺同生長者家得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-52
+    span:
+    - body
+    - 13550
+    - 13550
+  label: 5 師子王墮井為野干所救
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-53
+    span:
+    - body
+    - 13712
+    - 13712
+  label: 6 師子虎為善友野干兩舌分身喪命
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-54
+    span:
+    - body
+    - 14095
+    - 14095
+  label: 7 師子等十二獸更次教化
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-55
+    span:
+    - body
+    - 15000
+    - 15000
+  label: 2 象
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-56
+    span:
+    - body
+    - 15003
+    - 15003
+  label: 1 象王供養佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-57
+    span:
+    - body
+    - 15126
+    - 15126
+  label: 2 善住象王為轉輪王寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-58
+    span:
+    - body
+    - 15386
+    - 15386
+  label: 3 象子生而失母為仙人所養
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-59
+    span:
+    - body
+    - 15666
+    - 15666
+  label: 4 象獼猴鵽共為親友
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-60
+    span:
+    - body
+    - 15942
+    - 15942
+  label: 3 馬
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-61
+    span:
+    - body
+    - 15945
+    - 15945
+  label: 1 婆羅醯馬王為轉輪王寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-62
+    span:
+    - body
+    - 16006
+    - 16006
+  label: 4 牛
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-63
+    span:
+    - body
+    - 16009
+    - 16009
+  label: 1 大牛被賣走趣如來佛說往緣死得生天
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-64
+    span:
+    - body
+    - 16425
+    - 16425
+  label: 2 水牛王忍獼猴辱
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-65
+    span:
+    - body
+    - 16771
+    - 16771
+  label: 3 二牛捔力牽載
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-66
+    span:
+    - body
+    - 17090
+    - 17090
+  label: 4 迦羅越牛自說前身負一千錢三反作牛不了
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-67
+    span:
+    - body
+    - 17254
+    - 17254
+  label: 5 驢
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-68
+    span:
+    - body
+    - 17257
+    - 17257
+  label: 1 有驢挽車日行五百里
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-69
+    span:
+    - body
+    - 17474
+    - 17474
+  label: 2 驢効群牛為牛所殺
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-70
+    span:
+    - body
+    - 17562
+    - 17562
+  label: 6 狗
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-71
+    span:
+    - body
+    - 17565
+    - 17565
+  label: 1 狗乞食不得詣官訟主人
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-72
+    span:
+    - body
+    - 17776
+    - 17776
+  label: 2 狗子被殺時見沙門命終生豪貴家
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-73
+    span:
+    - body
+    - 18126
+    - 18126
+  label: 3 白狗生前世兒家被好供給捊出先身所藏之物
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-74
+    span:
+    - body
+    - 18760
+    - 18760
+  label: 4 弊狗因一比丘得生善心
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-75
+    span:
+    - body
+    - 19010
+    - 19010
+  label: 7 鹿
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-76
+    span:
+    - body
+    - 19013
+    - 19013
+  label: 1 鹿母落
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-77
+    span:
+    - body
+    - 19653
+    - 19653
+  label: 2 鹿王遭捕殺身以濟群眾
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-78
+    span:
+    - body
+    - 19805
+    - 19805
+  label: 8 銘陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-79
+    span:
+    - body
+    - 19809
+    - 19809
+  label: 1 銘陀獸剝皮濟獵師命
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-80
+    span:
+    - body
+    - 20379
+    - 20379
+  label: 9 野狐
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-81
+    span:
+    - body
+    - 20383
+    - 20383
+  label: 1 野狐從師子乞食得肥後為師子所食
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-82
+    span:
+    - body
+    - 20467
+    - 20467
+  label: 10 狼
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-83
+    span:
+    - body
+    - 20470
+    - 20470
+  label: 1 狼得他心害怨女嬰兒
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-84
+    span:
+    - body
+    - 20594
+    - 20594
+  label: 11 獼猴
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-85
+    span:
+    - body
+    - 20599
+    - 20599
+  label: 1 獼猴等四獸與梵志結緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-86
+    span:
+    - body
+    - 20867
+    - 20867
+  label: 2 獼猴奉佛鉢蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-87
+    span:
+    - body
+    - 21114
+    - 21114
+  label: 3 獼猴為五百仙人師
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-88
+    span:
+    - body
+    - 21429
+    - 21429
+  label: 4 五百獼猴効羅漢起佛圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-89
+    span:
+    - body
+    - 22051
+    - 22051
+  label: 5 獼猴學禪墮樹死得生天上
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-90
+    span:
+    - body
+    - 22097
+    - 22097
+  label: 6 獼猴與婢共戲
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-91
+    span:
+    - body
+    - 22212
+    - 22212
+  label: 12 兔
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-92
+    span:
+    - body
+    - 22216
+    - 22216
+  label: 1 兔王依附道人投身火聚生兜率天
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-93
+    span:
+    - body
+    - 22678
+    - 22678
+  label: 13 猫狸
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-94
+    span:
+    - body
+    - 22683
+    - 22683
+  label: 1 猫狸吞鼠鼠食其藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-95
+    span:
+    - body
+    - 22770
+    - 22770
+  label: 14 鼠
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-96
+    span:
+    - body
+    - 22774
+    - 22774
+  label: 1 鼠濟毘舍離命
+  type: mulu
+  level: 1
+- ref:
+    seq: 45
+    marker_id: KR6s0001_CBETA_045-mulu-97
+    span:
+    - body
+    - 22978
+    - 22978
+  label: 2 鼠偷蘇身長器中
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-juan-start
+    span:
+    - body
+    - 0
+    - 11509
+  label: 經律異相卷第四十八
+  type: juan
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 禽畜生部(四八)
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 金翅
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-3
+    span:
+    - body
+    - 13
+    - 13
+  label: 1 生住所資
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-4
+    span:
+    - body
+    - 394
+    - 394
+  label: 2 正音王死相
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-5
+    span:
+    - body
+    - 586
+    - 586
+  label: 2 千秋
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-6
+    span:
+    - body
+    - 590
+    - 590
+  label: 千秋生必害母
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-7
+    span:
+    - body
+    - 638
+    - 638
+  label: 3 雁
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-8
+    span:
+    - body
+    - 641
+    - 641
+  label: 1 金羽雁猶愛前生妻子日與一毛
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-9
+    span:
+    - body
+    - 911
+    - 911
+  label: 2 五百雁為獵所殺以聞佛法生天得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-10
+    span:
+    - body
+    - 1070
+    - 1070
+  label: 3 雁遇王羅不食得出
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-11
+    span:
+    - body
+    - 1179
+    - 1179
+  label: 4 鶴
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-12
+    span:
+    - body
+    - 1182
+    - 1182
+  label: 1 常吐根力八道之音
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-13
+    span:
+    - body
+    - 1266
+    - 1266
+  label: 5 鴿
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-14
+    span:
+    - body
+    - 1269
+    - 1269
+  label: 1 鴿鳥捨命施飢窮人
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-15
+    span:
+    - body
+    - 1334
+    - 1334
+  label: 2 鴿被鷹逐遇佛影則安弟子影猶戰
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-16
+    span:
+    - body
+    - 1548
+    - 1548
+  label: 6 雉
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-17
+    span:
+    - body
+    - 1551
+    - 1551
+  label: 1 雉救林火
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-18
+    span:
+    - body
+    - 1711
+    - 1711
+  label: 7 烏
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-19
+    span:
+    - body
+    - 1714
+    - 1714
+  label: 1 烏王甘蔗所領四烏使至沙竭國
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-20
+    span:
+    - body
+    - 2102
+    - 2102
+  label: 2 赤
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-21
+    span:
+    - body
+    - 2254
+    - 2254
+  label: 3 烏與鷄合共生一子
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-22
+    span:
+    - body
+    - 2357
+    - 2357
+  label: 3 蟲畜生部(四八)
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-23
+    span:
+    - body
+    - 2362
+    - 2362
+  label: 1 龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-24
+    span:
+    - body
+    - 2365
+    - 2365
+  label: 1 生住資待
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-25
+    span:
+    - body
+    - 2647
+    - 2647
+  label: 2 娑竭龍王為五百鬼神所護
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-26
+    span:
+    - body
+    - 2763
+    - 2763
+  label: 3 眷屬先少後多
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-27
+    span:
+    - body
+    - 2989
+    - 2989
+  label: 4 龍持戒至死不破
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-28
+    span:
+    - body
+    - 3229
+    - 3229
+  label: 5 四大龍王患金翅請佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-29
+    span:
+    - body
+    - 3695
+    - 3695
+  label: 2 蛇
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-30
+    span:
+    - body
+    - 3698
+    - 3698
+  label: 1 毒蛇捨金設會生忉利天
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-31
+    span:
+    - body
+    - 4005
+    - 4005
+  label: 2 一蛇首尾兩諍從尾則亡
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-32
+    span:
+    - body
+    - 4142
+    - 4142
+  label: 3 蛇龜蝦蟇遭飢相語
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-33
+    span:
+    - body
+    - 4195
+    - 4195
+  label: 3 龜
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-34
+    span:
+    - body
+    - 4198
+    - 4198
+  label: 1 盲龜值浮木孔
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-35
+    span:
+    - body
+    - 4299
+    - 4299
+  label: 4 魚
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-36
+    span:
+    - body
+    - 4302
+    - 4302
+  label: 1 百頭魚為捕者所得聞其往緣漁人悟道
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-37
+    span:
+    - body
+    - 4919
+    - 4919
+  label: 2 三魚隨濤流入小涇二強得反一羸被縶
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-38
+    span:
+    - body
+    - 5018
+    - 5018
+  label: 5 蛤
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-39
+    span:
+    - body
+    - 5021
+    - 5021
+  label: 1 蛤聞甘露死生天上見佛得道
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-40
+    span:
+    - body
+    - 5173
+    - 5173
+  label: 6 穀賊
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-41
+    span:
+    - body
+    - 5177
+    - 5177
+  label: 1 穀賊天金藏以報穀主
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-42
+    span:
+    - body
+    - 5460
+    - 5460
+  label: 7 蟲
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-43
+    span:
+    - body
+    - 5463
+    - 5463
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-44
+    span:
+    - body
+    - 5815
+    - 5815
+  label: 8 虱
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-45
+    span:
+    - body
+    - 5818
+    - 5818
+  label: 1 虱依坐禪人約飲血有時節
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-46
+    span:
+    - body
+    - 5987
+    - 5987
+  label: 地獄部
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-47
+    span:
+    - body
+    - 5987
+    - 5987
+  label: 1 地獄部上(四九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-48
+    span:
+    - body
+    - 5987
+    - 5987
+  label: 1 閻羅王等為獄司往緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-49
+    span:
+    - body
+    - 6110
+    - 6110
+  label: 2 閻羅王三時受苦
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-50
+    span:
+    - body
+    - 6247
+    - 6247
+  label: 3 閻羅王問罪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-51
+    span:
+    - body
+    - 6538
+    - 6538
+  label: 4 十八地獄及獄主名字
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-52
+    span:
+    - body
+    - 6676
+    - 6676
+  label: 5 三十地獄及獄主名字
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-53
+    span:
+    - body
+    - 7092
+    - 7092
+  label: 6 五官禁人作罪
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-54
+    span:
+    - body
+    - 7134
+    - 7134
+  label: 7 始受地獄生
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-55
+    span:
+    - body
+    - 7268
+    - 7268
+  label: 8 應生天墮地獄臨終有迎見善惡處
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-56
+    span:
+    - body
+    - 7444
+    - 7444
+  label: 9 八王使者於六齋日簡閱善惡
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-57
+    span:
+    - body
+    - 7638
+    - 7638
+  label: 10 寒熱邊地地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-58
+    span:
+    - body
+    - 8539
+    - 8539
+  label: 11 金剛山間八大地獄各有十六小獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 48
+    marker_id: KR6s0001_CBETA_048-mulu-59
+    span:
+    - body
+    - 10843
+    - 10843
+  label: 12 金剛山間別有十地獄
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6s0001_CBETA_050-juan-start
+    span:
+    - body
+    - 0
+    - 8809
+  label: 經律異相卷第五十
+  type: juan
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6s0001_CBETA_050-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 2 地獄部下(五〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6s0001_CBETA_050-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 1 阿鼻地獄受諸苦相
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6s0001_CBETA_050-mulu-3
+    span:
+    - body
+    - 1080
+    - 1080
+  label: 2 十八小地獄各有十八獄圍繞阿鼻
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6s0001_CBETA_050-mulu-4
+    span:
+    - body
+    - 6290
+    - 6290
+  label: 3 六十四地獄舉因示苦相
+  type: mulu
+  level: 1
+- ref:
+    seq: 50
+    marker_id: KR6s0001_CBETA_050-mulu-5
+    span:
+    - body
+    - 8092
+    - 8092
+  label: 4 五大地獄示受苦相
+  type: mulu
+  level: 1
+hash: sha256:47ef391640782a1c77501c6e70d7b51787e1ddb5d1096533702ce27051fcbda2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: CBETA
