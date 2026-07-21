@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR6s0001/bkk/v1/markers/0
 seq: 0
 markers:
-  front:
+  body:
   - {type: page-break, offset: 0, content: '', id: KR6s0001_CBETA_053-2121.0001a}
   - {type: line-break, offset: 0, content: '', id: T_0001a01}
   - {type: line-break, offset: 0, content: '', id: T_0001a02}
@@ -2893,6 +2893,5 @@ markers:
   - {type: line-break, offset: 8291, content: '', id: T_0007a21}
   - {type: line-break, offset: 8291, content: '', id: T_0007a22}
   - {type: line-break, offset: 8291, content: '', id: T_0007a23}
-  body: []
   back: []
-hash: sha256:c9f0a6fd780b8ae7a0c58b7c01c9e2a734bf38b02cadc3e0768b8edbfd239986
+hash: sha256:c173dc7540e10190ed8ba873126ab61b3a626e376d201c58199b78c6d97d63c5

@@ -26,7 +26,7 @@ metadata:
     short: CBETA
 assets:
   parts:
-  - {seq: 0, filename: KR6s0001_000-CBETA.yaml, hash: 'sha256:add0c8f0e2e967ab4d5c75d95552ac6f9fc148695456439c5e944ee8ac8fe754'}
+  - {seq: 0, filename: KR6s0001_000-CBETA.yaml, hash: 'sha256:d344a80c05689bf668054d7cd5f9b365699267fc80a3a6da832fe53e67e3ed9e'}
   - {seq: 2, filename: KR6s0001_002-CBETA.yaml, hash: 'sha256:c0e6257fb7421920a2c33cf3a13a09578146107e028d24b91d07d3c196263045'}
   - {seq: 3, filename: KR6s0001_003-CBETA.yaml, hash: 'sha256:f904c9b73e81a6b0558dde1c06e72f8184e699377ddd95e0f210f0bf2b087fef'}
   - {seq: 5, filename: KR6s0001_005-CBETA.yaml, hash: 'sha256:51bd7c796ffed06df431223e16eb1e716efb5472a8af06edacf45219490a0900'}
@@ -65,7 +65,7 @@ assets:
   - {seq: 48, filename: KR6s0001_048-CBETA.yaml, hash: 'sha256:1c07b237f141470c646f45601071d4afeef9c2297352ae211fecbf6305614560'}
   - {seq: 50, filename: KR6s0001_050-CBETA.yaml, hash: 'sha256:6295cd95c8f5779d48001e8391a076bbf7301d4b77b8f915ab988216bc60bf7f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0001_000-CBETA.markers.yaml, hash: 'sha256:bc707b461795720d8840e46d24153615e3db2370a653f8f839f568f9ac2af499'}
+  - {seq: 0, role: markers, filename: assets/KR6s0001_000-CBETA.markers.yaml, hash: 'sha256:0d44daec7a4354ed2852c8399778defc5067c07fab5c2ab02917e983bff4bb94'}
   - {seq: 2, role: markers, filename: assets/KR6s0001_002-CBETA.markers.yaml, hash: 'sha256:31b656c754f19afff36162077e7f4f0bf990f433044e557884ee8c561f1d1b3f'}
   - {seq: 3, role: markers, filename: assets/KR6s0001_003-CBETA.markers.yaml, hash: 'sha256:c9e952d8059424bff2ec5c9318074347f23e994c1a179b6a44af0576badcda3e'}
   - {seq: 5, role: markers, filename: assets/KR6s0001_005-CBETA.markers.yaml, hash: 'sha256:a9ecd65825a8a6637bc4b0a1ee524b1f9f5a1fcc5f7422ccee98e3d9d1167d97'}
@@ -108,7 +108,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -118,7 +118,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-2
     span:
-    - front
+    - body
     - 296
     - 296
   label: 天地部
@@ -128,7 +128,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-3
     span:
-    - front
+    - body
     - 296
     - 296
   label: 1 天部上(一)
@@ -138,7 +138,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-4
     span:
-    - front
+    - body
     - 299
     - 299
   label: 1 三界諸天
@@ -148,7 +148,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-5
     span:
-    - front
+    - body
     - 305
     - 305
   label: 1 欲界六天
@@ -158,7 +158,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-6
     span:
-    - front
+    - body
     - 311
     - 311
   label: 1 四天王天
@@ -168,7 +168,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-7
     span:
-    - front
+    - body
     - 943
     - 943
   label: 2 忉利天
@@ -178,7 +178,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-8
     span:
-    - front
+    - body
     - 1575
     - 1575
   label: 3 炎摩天
@@ -188,7 +188,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-9
     span:
-    - front
+    - body
     - 1742
     - 1742
   label: 4 兜率天
@@ -198,7 +198,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-10
     span:
-    - front
+    - body
     - 1956
     - 1956
   label: 5 化樂天
@@ -208,7 +208,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-11
     span:
-    - front
+    - body
     - 2085
     - 2085
   label: 6 他化自在天
@@ -218,7 +218,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-12
     span:
-    - front
+    - body
     - 2284
     - 2284
   label: 7 魔天
@@ -228,7 +228,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-13
     span:
-    - front
+    - body
     - 2538
     - 2538
   label: 2 色界二十三天
@@ -238,7 +238,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-14
     span:
-    - front
+    - body
     - 2546
     - 2546
   label: 1 梵身天
@@ -248,7 +248,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-15
     span:
-    - front
+    - body
     - 2624
     - 2624
   label: 2 梵輔天
@@ -258,7 +258,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-16
     span:
-    - front
+    - body
     - 2666
     - 2666
   label: 3 梵眾天
@@ -268,7 +268,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-17
     span:
-    - front
+    - body
     - 2706
     - 2706
   label: 4 大梵天
@@ -278,7 +278,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-18
     span:
-    - front
+    - body
     - 2919
     - 2919
   label: 5 光天
@@ -288,7 +288,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-19
     span:
-    - front
+    - body
     - 2946
     - 2946
   label: 6 少光天
@@ -298,7 +298,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-20
     span:
-    - front
+    - body
     - 2977
     - 2977
   label: 7 無量光天
@@ -308,7 +308,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-21
     span:
-    - front
+    - body
     - 3009
     - 3009
   label: 8 光音天
@@ -318,7 +318,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-22
     span:
-    - front
+    - body
     - 3132
     - 3132
   label: 9 淨天
@@ -328,7 +328,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-23
     span:
-    - front
+    - body
     - 3160
     - 3160
   label: 10 少淨天
@@ -338,7 +338,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-24
     span:
-    - front
+    - body
     - 3214
     - 3214
   label: 11 無量淨天
@@ -348,7 +348,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-25
     span:
-    - front
+    - body
     - 3247
     - 3247
   label: 12 遍淨天
@@ -358,7 +358,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-26
     span:
-    - front
+    - body
     - 3322
     - 3322
   label: 13 嚴飾天
@@ -368,7 +368,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-27
     span:
-    - front
+    - body
     - 3353
     - 3353
   label: 14 少嚴飾天
@@ -378,7 +378,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-28
     span:
-    - front
+    - body
     - 3376
     - 3376
   label: 15 無量嚴飾天
@@ -388,7 +388,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-29
     span:
-    - front
+    - body
     - 3401
     - 3401
   label: 16 嚴飾果實天
@@ -398,7 +398,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-30
     span:
-    - front
+    - body
     - 3448
     - 3448
   label: 17 無想天
@@ -408,7 +408,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-31
     span:
-    - front
+    - body
     - 3522
     - 3522
   label: 18 不煩天
@@ -418,7 +418,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-32
     span:
-    - front
+    - body
     - 3572
     - 3572
   label: 19 無熱天
@@ -428,7 +428,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-33
     span:
-    - front
+    - body
     - 3631
     - 3631
   label: 20 善見天
@@ -438,7 +438,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-34
     span:
-    - front
+    - body
     - 3695
     - 3695
   label: 21 大善見天
@@ -448,7 +448,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-35
     span:
-    - front
+    - body
     - 3764
     - 3764
   label: 22 色究竟天
@@ -458,7 +458,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-36
     span:
-    - front
+    - body
     - 3854
     - 3854
   label: 23 摩醯首羅天
@@ -468,7 +468,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-37
     span:
-    - front
+    - body
     - 3983
     - 3983
   label: 3 無色四天
@@ -478,7 +478,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-38
     span:
-    - front
+    - body
     - 4231
     - 4231
   label: 2 三界成壞
@@ -488,7 +488,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-39
     span:
-    - front
+    - body
     - 4237
     - 4237
   label: 1 三小災
@@ -498,7 +498,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-40
     span:
-    - front
+    - body
     - 4793
     - 4793
   label: 2 三大災
@@ -508,7 +508,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-41
     span:
-    - front
+    - body
     - 6975
     - 6975
   label: 3 劫之修短
@@ -518,7 +518,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-42
     span:
-    - front
+    - body
     - 7142
     - 7142
   label: 4 日
@@ -528,7 +528,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-43
     span:
-    - front
+    - body
     - 7346
     - 7346
   label: 5 月
@@ -538,7 +538,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-44
     span:
-    - front
+    - body
     - 7628
     - 7628
   label: 6 星
@@ -548,7 +548,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-45
     span:
-    - front
+    - body
     - 7709
     - 7709
   label: 7 雷
@@ -558,7 +558,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-46
     span:
-    - front
+    - body
     - 7757
     - 7757
   label: 8 電
@@ -568,7 +568,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-47
     span:
-    - front
+    - body
     - 7815
     - 7815
   label: 9 雲
@@ -578,7 +578,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-48
     span:
-    - front
+    - body
     - 7948
     - 7948
   label: 10 風
@@ -588,7 +588,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0001_CBETA_000-mulu-49
     span:
-    - front
+    - body
     - 8030
     - 8030
   label: 11 雨
@@ -9434,4 +9434,4 @@ table_of_contents:
   label: 4 五大地獄示受苦相
   type: mulu
   level: 1
-hash: sha256:0efd27bd096d66164b1a80e0165707f8fe7b5819ce1e6e667cbab023deff84a8
+hash: sha256:b03d61f55f8a2442d736124ff275fb515c121a78df554ebb07c89ca42e4d4952
